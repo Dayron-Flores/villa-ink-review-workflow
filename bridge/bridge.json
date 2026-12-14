@@ -1,0 +1,65 @@
+{
+  "after": {
+    "changed_ink": 48,
+    "changed_inside_validation": 0,
+    "changed_states": 64,
+    "changed_supervision": 16,
+    "crop_ct_digest": "4c7bf7d8909fc1b310819302288d71a244b2fdcd02c0fe86be6b500c624ff510",
+    "revision": 1,
+    "shape_zyx": [
+      24,
+      1024,
+      1024
+    ],
+    "single_patch_loss": 0.66806883889843,
+    "train_ink": 183347,
+    "training": 58,
+    "unique_training": 838661,
+    "updated_parameters_sha256": "05f024a7b95b583e135481ed066c95838d5777f6561850408c3d32bac8acb1e3",
+    "validation": 16,
+    "validation_digest": "8fa61ad35187e7896150d3d7b004c1322eb95f63e765e0a5df4f36f195653132",
+    "validation_pixels": 181931,
+    "validation_tensors_sha256": "e36b20907b4e5af88893eb3a2476438c25d61554d743be939f9e0e8aa5f8358f"
+  },
+  "before": {
+    "changed_ink": 0,
+    "changed_inside_validation": 0,
+    "changed_states": 0,
+    "changed_supervision": 0,
+    "crop_ct_digest": "4c7bf7d8909fc1b310819302288d71a244b2fdcd02c0fe86be6b500c624ff510",
+    "revision": 0,
+    "shape_zyx": [
+      24,
+      1024,
+      1024
+    ],
+    "single_patch_loss": 0.6679637502026663,
+    "train_ink": 183331,
+    "training": 58,
+    "unique_training": 838677,
+    "updated_parameters_sha256": "5a406847d131f494478864b626e3cd3fbe1c139017033d32a896e86acfab4975",
+    "validation": 16,
+    "validation_digest": "8fa61ad35187e7896150d3d7b004c1322eb95f63e765e0a5df4f36f195653132",
+    "validation_pixels": 181931,
+    "validation_tensors_sha256": "e36b20907b4e5af88893eb3a2476438c25d61554d743be939f9e0e8aa5f8358f"
+  },
+  "changed_training_patches": 1,
+  "crop": "PHerc0009B",
+  "local_villa_scale": 0,
+  "max_parameter_change": 0.00012430063296689497,
+  "reserved_export_rejected": true,
+  "simulated": true,
+  "source_before_hashes": [
+    "4c7bf7d8909fc1b310819302288d71a244b2fdcd02c0fe86be6b500c624ff510",
+    "ec7eb7598bd9eabad59b79c3a90f82bfe8f099547d18f7a803d003546eb28f01",
+    "98ab736323aaf063bbd228fb7f6695579a73469e8899f3377e64c449eccf3f76",
+    "8fa61ad35187e7896150d3d7b004c1322eb95f63e765e0a5df4f36f195653132"
+  ],
+  "source_level": 2,
+  "source_origin_yx": [
+    4480,
+    1664
+  ],
+  "source_unchanged": true,
+  "villa_converter_sha256": "5c8b41c6b5741a79f4236a65240c3c6c06861fbe6cfb85c60fa54f5c13f86355"
+}

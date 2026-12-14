@@ -1,0 +1,604 @@
+{
+  "PHerc0500P2": {
+    "density": {
+      "indices": [
+        21,
+        35,
+        27,
+        63,
+        20,
+        62,
+        25,
+        38
+      ],
+      "errors": 17633,
+      "support": 130915
+    },
+    "density_supported": {
+      "indices": [
+        21,
+        35,
+        27,
+        63,
+        20,
+        62,
+        25,
+        38
+      ],
+      "errors": 17633,
+      "support": 130915
+    },
+    "positive": {
+      "indices": [
+        21,
+        35,
+        63,
+        27,
+        20,
+        56,
+        62,
+        30
+      ],
+      "errors": 25566,
+      "support": 129218
+    },
+    "positive_supported": {
+      "indices": [
+        21,
+        35,
+        63,
+        27,
+        20,
+        56,
+        62,
+        30
+      ],
+      "errors": 25566,
+      "support": 129218
+    },
+    "variance": {
+      "indices": [
+        25,
+        42,
+        38,
+        30,
+        50,
+        22,
+        35,
+        43
+      ],
+      "errors": 17721,
+      "support": 116183
+    },
+    "variance_supported": {
+      "indices": [
+        25,
+        42,
+        30,
+        38,
+        22,
+        35,
+        43,
+        34
+      ],
+      "errors": 24707,
+      "support": 130915
+    }
+  },
+  "PHerc0841": {
+    "density": {
+      "indices": [
+        12,
+        20,
+        22,
+        23,
+        9,
+        41,
+        53,
+        60
+      ],
+      "errors": 27810,
+      "support": 120292
+    },
+    "density_supported": {
+      "indices": [
+        12,
+        20,
+        22,
+        41,
+        53,
+        60,
+        42,
+        50
+      ],
+      "errors": 28049,
+      "support": 131012
+    },
+    "positive": {
+      "indices": [
+        20,
+        12,
+        23,
+        22,
+        9,
+        41,
+        53,
+        60
+      ],
+      "errors": 27810,
+      "support": 120292
+    },
+    "positive_supported": {
+      "indices": [
+        20,
+        12,
+        22,
+        23,
+        41,
+        53,
+        60,
+        9
+      ],
+      "errors": 27810,
+      "support": 120292
+    },
+    "variance": {
+      "indices": [
+        29,
+        7,
+        31,
+        9,
+        21,
+        53,
+        0,
+        8
+      ],
+      "errors": 18829,
+      "support": 65791
+    },
+    "variance_supported": {
+      "indices": [
+        29,
+        21,
+        53,
+        14,
+        37,
+        20,
+        28,
+        43
+      ],
+      "errors": 20672,
+      "support": 131012
+    }
+  },
+  "PHerc0500P2-A": {
+    "density": {
+      "indices": [
+        37,
+        38,
+        50,
+        45,
+        0,
+        3,
+        42,
+        39
+      ],
+      "errors": 16372,
+      "support": 114688
+    },
+    "density_supported": {
+      "indices": [
+        37,
+        38,
+        50,
+        45,
+        0,
+        42,
+        39,
+        1
+      ],
+      "errors": 19480,
+      "support": 131072
+    },
+    "positive": {
+      "indices": [
+        37,
+        38,
+        3,
+        0,
+        45,
+        50,
+        39,
+        42
+      ],
+      "errors": 16372,
+      "support": 114688
+    },
+    "positive_supported": {
+      "indices": [
+        37,
+        38,
+        0,
+        45,
+        50,
+        39,
+        42,
+        1
+      ],
+      "errors": 19480,
+      "support": 131072
+    },
+    "variance": {
+      "indices": [
+        3,
+        11,
+        5,
+        9,
+        16,
+        49,
+        31,
+        8
+      ],
+      "errors": 14092,
+      "support": 81743
+    },
+    "variance_supported": {
+      "indices": [
+        9,
+        16,
+        49,
+        8,
+        31,
+        17,
+        42,
+        0
+      ],
+      "errors": 21783,
+      "support": 130895
+    }
+  },
+  "PHerc0500P2-B": {
+    "density": {
+      "indices": [
+        13,
+        60,
+        54,
+        55,
+        21,
+        27,
+        19,
+        32
+      ],
+      "errors": 4238,
+      "support": 32768
+    },
+    "density_supported": {
+      "indices": [
+        27,
+        19,
+        18,
+        1,
+        35,
+        11,
+        10,
+        2
+      ],
+      "errors": 25108,
+      "support": 129589
+    },
+    "positive": {
+      "indices": [
+        13,
+        54,
+        60,
+        55,
+        21,
+        27,
+        19,
+        32
+      ],
+      "errors": 4238,
+      "support": 32768
+    },
+    "positive_supported": {
+      "indices": [
+        27,
+        19,
+        1,
+        35,
+        11,
+        18,
+        3,
+        0
+      ],
+      "errors": 22462,
+      "support": 109550
+    },
+    "variance": {
+      "indices": [
+        40,
+        1,
+        18,
+        63,
+        16,
+        44,
+        5,
+        32
+      ],
+      "errors": 9380,
+      "support": 44411
+    },
+    "variance_supported": {
+      "indices": [
+        18,
+        1,
+        19,
+        10,
+        11,
+        2,
+        35,
+        27
+      ],
+      "errors": 25108,
+      "support": 129589
+    }
+  },
+  "PHerc0500P2-C": {
+    "density": {
+      "indices": [
+        18,
+        14,
+        17,
+        16,
+        33,
+        28,
+        47,
+        54
+      ],
+      "errors": 14084,
+      "support": 53733
+    },
+    "density_supported": {
+      "indices": [
+        17,
+        18,
+        33,
+        26,
+        25,
+        42,
+        34,
+        16
+      ],
+      "errors": 30077,
+      "support": 115871
+    },
+    "positive": {
+      "indices": [
+        14,
+        18,
+        17,
+        16,
+        33,
+        28,
+        47,
+        13
+      ],
+      "errors": 14084,
+      "support": 53733
+    },
+    "positive_supported": {
+      "indices": [
+        18,
+        17,
+        33,
+        16,
+        42,
+        34,
+        41,
+        26
+      ],
+      "errors": 22742,
+      "support": 106657
+    },
+    "variance": {
+      "indices": [
+        28,
+        54,
+        20,
+        26,
+        55,
+        33,
+        21,
+        42
+      ],
+      "errors": 9465,
+      "support": 42774
+    },
+    "variance_supported": {
+      "indices": [
+        26,
+        25,
+        17,
+        34,
+        18,
+        33,
+        42,
+        35
+      ],
+      "errors": 27352,
+      "support": 119274
+    }
+  },
+  "PHerc0841-A": {
+    "density": {
+      "indices": [
+        10,
+        40,
+        21,
+        18,
+        0,
+        22,
+        23,
+        53
+      ],
+      "errors": 8593,
+      "support": 56504
+    },
+    "density_supported": {
+      "indices": [
+        10,
+        21,
+        18,
+        11,
+        29,
+        3,
+        13,
+        12
+      ],
+      "errors": 26055,
+      "support": 131072
+    },
+    "positive": {
+      "indices": [
+        10,
+        40,
+        21,
+        18,
+        0,
+        9,
+        11,
+        22
+      ],
+      "errors": 16836,
+      "support": 83569
+    },
+    "positive_supported": {
+      "indices": [
+        10,
+        21,
+        18,
+        11,
+        29,
+        9,
+        3,
+        12
+      ],
+      "errors": 23537,
+      "support": 125369
+    },
+    "variance": {
+      "indices": [
+        52,
+        5,
+        49,
+        55,
+        44,
+        50,
+        48,
+        15
+      ],
+      "errors": 78,
+      "support": 16384
+    },
+    "variance_supported": {
+      "indices": [
+        5,
+        13,
+        11,
+        2,
+        12,
+        10,
+        19,
+        21
+      ],
+      "errors": 27730,
+      "support": 131072
+    }
+  },
+  "PHerc0841-B": {
+    "density": {
+      "indices": [
+        10,
+        58,
+        44,
+        18,
+        20,
+        32,
+        23,
+        22
+      ],
+      "errors": 3029,
+      "support": 44391
+    },
+    "density_supported": {
+      "indices": [
+        10,
+        18,
+        20,
+        12,
+        11,
+        19,
+        26,
+        27
+      ],
+      "errors": 11680,
+      "support": 125491
+    },
+    "positive": {
+      "indices": [
+        10,
+        58,
+        44,
+        18,
+        22,
+        20,
+        16,
+        23
+      ],
+      "errors": 3029,
+      "support": 44391
+    },
+    "positive_supported": {
+      "indices": [
+        10,
+        18,
+        20,
+        12,
+        11,
+        19,
+        28,
+        17
+      ],
+      "errors": 11780,
+      "support": 103245
+    },
+    "variance": {
+      "indices": [
+        22,
+        14,
+        21,
+        30,
+        13,
+        60,
+        38,
+        55
+      ],
+      "errors": 0,
+      "support": 115
+    },
+    "variance_supported": {
+      "indices": [
+        19,
+        11,
+        12,
+        18,
+        26,
+        10,
+        27,
+        20
+      ],
+      "errors": 11680,
+      "support": 125491
+    }
+  }
+}

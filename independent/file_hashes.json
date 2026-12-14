@@ -1,0 +1,9 @@
+{
+  "PHerc0814": {
+    "inklabels.npy": "c4fc827c5d5d3000ba201bd8089d231039ea2e4f7c4fe92e25f4a832b0810e24",
+    "native.npy": "8162b2e08c6891568eb654a066911fba34b947225a69dd54251bfc08a629d0dd",
+    "pooled.npy": "c23f8cd11ac524f3bce84c5358c6b5fce4d0e6d791c985b0b695666ad6f8cbd8",
+    "supervision.npy": "5a29496c93b7938ec91be6b23c7155848a9b0a9d93cd7c0e56bdfcfefef76f17",
+    "validation.npy": "2240ed92784004a625ec87658ffe4f34a89622acd4f22a60eee313c11c0cea8b"
+  }
+}

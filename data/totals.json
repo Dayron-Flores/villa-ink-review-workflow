@@ -1,0 +1,42 @@
+{
+  "D01_below_density": [
+    113,
+    0
+  ],
+  "D02_reserved_within_16": [
+    140,
+    0
+  ],
+  "D03_unique_supervised_ink": [
+    191463,
+    384889
+  ],
+  "D04_regions_touched": [
+    8,
+    16
+  ],
+  "D05_mean_distance": [
+    51.179560554964155,
+    24.671366690235256
+  ],
+  "D06_max_absolute_fraction_error": [
+    0.15093083659629647,
+    2.220446049250313e-16
+  ],
+  "D07_native_elements": [
+    301989888,
+    56623104
+  ],
+  "D08_block_requests": [
+    354,
+    167
+  ],
+  "D09_bytes": [
+    78643200,
+    26681344
+  ],
+  "D10_stale_views": [
+    33,
+    0
+  ]
+}

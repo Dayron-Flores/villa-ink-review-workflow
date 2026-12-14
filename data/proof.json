@@ -1,0 +1,1661 @@
+{
+  "D01": {
+    "cases": {
+      "PHerc0009B": {
+        "after": 463,
+        "before": 514,
+        "below_after": 0,
+        "below_before": 51,
+        "eligible": 828,
+        "sha256": {
+          "inklabels": "ec7eb7598bd9eabad59b79c3a90f82bfe8f099547d18f7a803d003546eb28f01",
+          "pooled": "4c7bf7d8909fc1b310819302288d71a244b2fdcd02c0fe86be6b500c624ff510",
+          "supervision": "98ab736323aaf063bbd228fb7f6695579a73469e8899f3377e64c449eccf3f76",
+          "validation": "8fa61ad35187e7896150d3d7b004c1322eb95f63e765e0a5df4f36f195653132"
+        }
+      },
+      "PHerc0500P2": {
+        "after": 282,
+        "before": 306,
+        "below_after": 0,
+        "below_before": 24,
+        "eligible": 613,
+        "sha256": {
+          "inklabels": "a5e5160a8cbd01135abc994c0875827200318298e2fc9f9a75895fa1f1b25f84",
+          "pooled": "16ea1d3842706abbe29745e17dd96b3e0f8fe636df1ba94270a7e6b85fc36dc2",
+          "supervision": "025e99c957d94a2227aaf64dbe56c07013bff6b701a2e4f28dda28c59cfcbf13",
+          "validation": "f5fb04aa5b882706b9309e885f19477261336ef76a150c3b4d3489dfac3953ec"
+        }
+      },
+      "PHerc0500P2-A": {
+        "after": 312,
+        "before": 338,
+        "below_after": 0,
+        "below_before": 26,
+        "eligible": 565,
+        "sha256": {
+          "inklabels": "4fff0a8e2dea48f49142580683e4ba36bd98529fbe9d30c25ff2ac9959c6e72e",
+          "pooled": "97b3169f64054982b8b70a0ad6cc31910fe042220965e2d00ca9d6b1f8ad8682",
+          "supervision": "3a8f0d8e917ca3abefe97df295860fa1b8298680e940817c07aee65b8e1e1ade",
+          "validation": "f5fb04aa5b882706b9309e885f19477261336ef76a150c3b4d3489dfac3953ec"
+        }
+      },
+      "PHerc0500P2-B": {
+        "after": 89,
+        "before": 98,
+        "below_after": 0,
+        "below_before": 9,
+        "eligible": 182,
+        "sha256": {
+          "inklabels": "ade66da524a367efe616e6a2003259f2199d1e83bacd8a6a6b14a89e96bcc609",
+          "pooled": "7192f1bcb9680e5a9b6af24f883986ed1772baa47be017b6aee23516ddde2bfe",
+          "supervision": "4fb0b1c4a53cbdff272c790b602e7cade8b610ede9ac798f5540b654ba43b569",
+          "validation": "9e73127dbe663c4c2ab7ab5774dbcdfd46c9b985e57078f7bb3bd2b26b528c2b"
+        }
+      },
+      "PHerc0500P2-C": {
+        "after": 63,
+        "before": 68,
+        "below_after": 0,
+        "below_before": 5,
+        "eligible": 102,
+        "sha256": {
+          "inklabels": "acff2bbd26c546dca4628c50fbb230346601f04ce8b5d947ced3c8ccef2491e8",
+          "pooled": "1dd6117b31b4e023cb9cf583b198114c37b4111a619335503c2e6a4712e61bb9",
+          "supervision": "e1eb48642dc7165e93f9e80c4bf66e5fa0bf24106fa00d2b0a6648f85f7dbf1a",
+          "validation": "c1d80af7bd482b57db24c4138b527a07e87482508145bc37a0093b6595703ce4"
+        }
+      },
+      "PHerc0841": {
+        "after": 345,
+        "before": 383,
+        "below_after": 0,
+        "below_before": 38,
+        "eligible": 640,
+        "sha256": {
+          "inklabels": "6a21b28b02cafa25859c9472b94933a16abf7b568474dba0cf545bb9f2bcdc5b",
+          "pooled": "52056c9de7533aa856eb0ea4f98dea13a58bfc63267475b86f02201e1a8010a8",
+          "supervision": "d7f90f4d650aa0b51db48e3bb294bf0a982c2ae6e33c01dd9c3292ad32f4f521",
+          "validation": "f5fb04aa5b882706b9309e885f19477261336ef76a150c3b4d3489dfac3953ec"
+        }
+      },
+      "PHerc0841-A": {
+        "after": 174,
+        "before": 186,
+        "below_after": 0,
+        "below_before": 12,
+        "eligible": 275,
+        "sha256": {
+          "inklabels": "4fb39917402c35a570856e2683db660dfeea40010391477c715ff8498f464f17",
+          "pooled": "bcc1dda8d95903ab631d072a61c47137c8003e05aee5de28c5cb67b97c4f577d",
+          "supervision": "da8625484d67644d87422f2ed87dffd978218e1e172cbbfd79d4a10c83d9fead",
+          "validation": "cdb4631c916a081c0bf44731bd97c06a84a0c082d67f58c12c05294d0ac6c794"
+        }
+      },
+      "PHerc0841-B": {
+        "after": 91,
+        "before": 95,
+        "below_after": 0,
+        "below_before": 4,
+        "eligible": 117,
+        "sha256": {
+          "inklabels": "b01d624de2b045408e0376df2f49917deeca41963f045f8601259379db2d6f63",
+          "pooled": "f61b4a3215bc56494e7ee0cbbb08b3814c7ba8e049584536be5ec0ee8a3512e0",
+          "supervision": "9cfcfdb7e3a4ca5ce4c70bafec700930a56f50143ce57fbc250dc941920e88aa",
+          "validation": "cea4655c0cb426ee247a5748de1458b1de3576db659cccac5e65a56d8c759642"
+        }
+      }
+    },
+    "condition": "128 px windows, >=80% support and >=10% ink",
+    "measurement": "Selections below the requested ink density",
+    "method": "Exact supervised ink density",
+    "reference": "Villa labeled_patch_coverage bounding rectangles"
+  },
+  "D02": {
+    "cases": {
+      "PHerc0009B": {
+        "after": 617,
+        "before": 757,
+        "retained_ink": 182510,
+        "train_ink": 183331,
+        "violations_after": 0,
+        "violations_before": 140
+      },
+      "PHerc0500P2": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0500P2-A": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0500P2-B": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0500P2-C": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0841": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0841-A": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      },
+      "PHerc0841-B": {
+        "after": 0,
+        "before": 0,
+        "retained_ink": 0,
+        "train_ink": 0,
+        "violations_after": 0,
+        "violations_before": 0
+      }
+    },
+    "condition": "Training split only",
+    "measurement": "Fields violating the reserved margin and surviving supervised ink",
+    "method": "Exclude the full input and a 16 px square margin around reserved data",
+    "reference": "Any trainable pixel inside a field"
+  },
+  "D03": {
+    "cases": {
+      "PHerc0009B": {
+        "12": {
+          "disjoint": {
+            "ink": 128970,
+            "missed_by_reader": 13177,
+            "used": 12
+          },
+          "greedy": {
+            "ink": 128970,
+            "missed_by_reader": 13177,
+            "used": 12
+          },
+          "refined": {
+            "ink": 128970,
+            "missed_by_reader": 13177,
+            "used": 12
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 159556,
+            "missed_by_reader": 20935,
+            "used": 16
+          },
+          "greedy": {
+            "ink": 160064,
+            "missed_by_reader": 21002,
+            "used": 16
+          },
+          "refined": {
+            "ink": 160520,
+            "missed_by_reader": 20580,
+            "used": 16
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 50432,
+            "missed_by_reader": 5950,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 50432,
+            "missed_by_reader": 5950,
+            "used": 4
+          },
+          "refined": {
+            "ink": 50432,
+            "missed_by_reader": 5950,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 92190,
+            "missed_by_reader": 8318,
+            "used": 8
+          },
+          "greedy": {
+            "ink": 92190,
+            "missed_by_reader": 8318,
+            "used": 8
+          },
+          "refined": {
+            "ink": 92190,
+            "missed_by_reader": 8318,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0500P2": {
+        "12": {
+          "disjoint": {
+            "ink": 120722,
+            "missed_by_reader": 32343,
+            "used": 12
+          },
+          "greedy": {
+            "ink": 123177,
+            "missed_by_reader": 36977,
+            "used": 12
+          },
+          "refined": {
+            "ink": 123177,
+            "missed_by_reader": 36977,
+            "used": 12
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 128316,
+            "missed_by_reader": 33529,
+            "used": 15
+          },
+          "greedy": {
+            "ink": 135931,
+            "missed_by_reader": 39390,
+            "used": 16
+          },
+          "refined": {
+            "ink": 136956,
+            "missed_by_reader": 39505,
+            "used": 16
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 53544,
+            "missed_by_reader": 17573,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 53544,
+            "missed_by_reader": 17573,
+            "used": 4
+          },
+          "refined": {
+            "ink": 53544,
+            "missed_by_reader": 17573,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 93222,
+            "missed_by_reader": 27054,
+            "used": 8
+          },
+          "greedy": {
+            "ink": 93222,
+            "missed_by_reader": 27054,
+            "used": 8
+          },
+          "refined": {
+            "ink": 93222,
+            "missed_by_reader": 27054,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0500P2-A": {
+        "12": {
+          "disjoint": {
+            "ink": 132591,
+            "missed_by_reader": 21133,
+            "used": 12
+          },
+          "greedy": {
+            "ink": 133160,
+            "missed_by_reader": 21014,
+            "used": 12
+          },
+          "refined": {
+            "ink": 134461,
+            "missed_by_reader": 21160,
+            "used": 12
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 151028,
+            "missed_by_reader": 25191,
+            "used": 16
+          },
+          "greedy": {
+            "ink": 153388,
+            "missed_by_reader": 25306,
+            "used": 16
+          },
+          "refined": {
+            "ink": 155166,
+            "missed_by_reader": 26759,
+            "used": 16
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 54945,
+            "missed_by_reader": 8300,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 54945,
+            "missed_by_reader": 8300,
+            "used": 4
+          },
+          "refined": {
+            "ink": 54945,
+            "missed_by_reader": 8300,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 100242,
+            "missed_by_reader": 13274,
+            "used": 8
+          },
+          "greedy": {
+            "ink": 100242,
+            "missed_by_reader": 13274,
+            "used": 8
+          },
+          "refined": {
+            "ink": 100242,
+            "missed_by_reader": 13274,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0500P2-B": {
+        "12": {
+          "disjoint": {
+            "ink": 40245,
+            "missed_by_reader": 22663,
+            "used": 6
+          },
+          "greedy": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          },
+          "refined": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 40245,
+            "missed_by_reader": 22663,
+            "used": 6
+          },
+          "greedy": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          },
+          "refined": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 36343,
+            "missed_by_reader": 20823,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 37652,
+            "missed_by_reader": 22132,
+            "used": 4
+          },
+          "refined": {
+            "ink": 37652,
+            "missed_by_reader": 22132,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 40245,
+            "missed_by_reader": 22663,
+            "used": 6
+          },
+          "greedy": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          },
+          "refined": {
+            "ink": 40652,
+            "missed_by_reader": 22743,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0500P2-C": {
+        "12": {
+          "disjoint": {
+            "ink": 41178,
+            "missed_by_reader": 14222,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 47243,
+            "missed_by_reader": 18019,
+            "used": 10
+          },
+          "refined": {
+            "ink": 47243,
+            "missed_by_reader": 18019,
+            "used": 10
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 41178,
+            "missed_by_reader": 14222,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 47243,
+            "missed_by_reader": 18019,
+            "used": 10
+          },
+          "refined": {
+            "ink": 47243,
+            "missed_by_reader": 18019,
+            "used": 10
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 41178,
+            "missed_by_reader": 14222,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 41178,
+            "missed_by_reader": 14222,
+            "used": 4
+          },
+          "refined": {
+            "ink": 44187,
+            "missed_by_reader": 17555,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 41178,
+            "missed_by_reader": 14222,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 47130,
+            "missed_by_reader": 18008,
+            "used": 8
+          },
+          "refined": {
+            "ink": 47243,
+            "missed_by_reader": 18019,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0841": {
+        "12": {
+          "disjoint": {
+            "ink": 132172,
+            "missed_by_reader": 29819,
+            "used": 12
+          },
+          "greedy": {
+            "ink": 132742,
+            "missed_by_reader": 29575,
+            "used": 12
+          },
+          "refined": {
+            "ink": 136643,
+            "missed_by_reader": 32224,
+            "used": 12
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 148210,
+            "missed_by_reader": 36626,
+            "used": 16
+          },
+          "greedy": {
+            "ink": 155558,
+            "missed_by_reader": 37036,
+            "used": 16
+          },
+          "refined": {
+            "ink": 159261,
+            "missed_by_reader": 37450,
+            "used": 16
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 54776,
+            "missed_by_reader": 10202,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 54776,
+            "missed_by_reader": 10202,
+            "used": 4
+          },
+          "refined": {
+            "ink": 54776,
+            "missed_by_reader": 10202,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 99558,
+            "missed_by_reader": 18193,
+            "used": 8
+          },
+          "greedy": {
+            "ink": 99558,
+            "missed_by_reader": 18193,
+            "used": 8
+          },
+          "refined": {
+            "ink": 99558,
+            "missed_by_reader": 18193,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0841-A": {
+        "12": {
+          "disjoint": {
+            "ink": 86772,
+            "missed_by_reader": 21871,
+            "used": 9
+          },
+          "greedy": {
+            "ink": 92233,
+            "missed_by_reader": 25331,
+            "used": 12
+          },
+          "refined": {
+            "ink": 94342,
+            "missed_by_reader": 25913,
+            "used": 12
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 86772,
+            "missed_by_reader": 21871,
+            "used": 9
+          },
+          "greedy": {
+            "ink": 94913,
+            "missed_by_reader": 26393,
+            "used": 16
+          },
+          "refined": {
+            "ink": 95153,
+            "missed_by_reader": 26393,
+            "used": 16
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 52847,
+            "missed_by_reader": 10732,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 52847,
+            "missed_by_reader": 10732,
+            "used": 4
+          },
+          "refined": {
+            "ink": 52847,
+            "missed_by_reader": 10732,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 84814,
+            "missed_by_reader": 21790,
+            "used": 8
+          },
+          "greedy": {
+            "ink": 83068,
+            "missed_by_reader": 21571,
+            "used": 8
+          },
+          "refined": {
+            "ink": 84814,
+            "missed_by_reader": 21790,
+            "used": 8
+          }
+        }
+      },
+      "PHerc0841-B": {
+        "12": {
+          "disjoint": {
+            "ink": 51767,
+            "missed_by_reader": 7343,
+            "used": 5
+          },
+          "greedy": {
+            "ink": 61891,
+            "missed_by_reader": 8533,
+            "used": 10
+          },
+          "refined": {
+            "ink": 61891,
+            "missed_by_reader": 8533,
+            "used": 10
+          }
+        },
+        "16": {
+          "disjoint": {
+            "ink": 51767,
+            "missed_by_reader": 7343,
+            "used": 5
+          },
+          "greedy": {
+            "ink": 61891,
+            "missed_by_reader": 8533,
+            "used": 10
+          },
+          "refined": {
+            "ink": 61891,
+            "missed_by_reader": 8533,
+            "used": 10
+          }
+        },
+        "4": {
+          "disjoint": {
+            "ink": 45714,
+            "missed_by_reader": 4868,
+            "used": 4
+          },
+          "greedy": {
+            "ink": 45991,
+            "missed_by_reader": 5060,
+            "used": 4
+          },
+          "refined": {
+            "ink": 47750,
+            "missed_by_reader": 3707,
+            "used": 4
+          }
+        },
+        "8": {
+          "disjoint": {
+            "ink": 51767,
+            "missed_by_reader": 7343,
+            "used": 5
+          },
+          "greedy": {
+            "ink": 60982,
+            "missed_by_reader": 8440,
+            "used": 8
+          },
+          "refined": {
+            "ink": 61870,
+            "missed_by_reader": 8524,
+            "used": 8
+          }
+        }
+      }
+    },
+    "condition": "Known annotations, budgets 4, 8, 12, 16",
+    "measurement": "Distinct supervised ink pixels, disjoint ties count as ties",
+    "method": "Best seed plus up to twelve single-window exchanges",
+    "reference": "Marginal coverage and disjoint density ranking"
+  },
+  "D04": {
+    "cases": {
+      "PHerc0009B": {
+        "chosen": [
+          12540,
+          11251,
+          10824,
+          13503,
+          8520,
+          12773
+        ],
+        "greedy": [
+          12540,
+          11251,
+          10824,
+          13503,
+          0,
+          12773
+        ],
+        "possible": [
+          12540,
+          11251,
+          10824,
+          13503,
+          8520,
+          12773
+        ],
+        "regions": 6
+      },
+      "PHerc0500P2": {
+        "chosen": [
+          14050,
+          13551,
+          13579,
+          10322,
+          7089,
+          244
+        ],
+        "greedy": [
+          14050,
+          13551,
+          13579,
+          10322,
+          0,
+          0
+        ],
+        "possible": [
+          14050,
+          13551,
+          13579,
+          10322,
+          7089,
+          244
+        ],
+        "regions": 6
+      },
+      "PHerc0500P2-A": {
+        "chosen": [
+          13322,
+          12584,
+          15091,
+          13550
+        ],
+        "greedy": [
+          13322,
+          0,
+          15091,
+          13550
+        ],
+        "possible": [
+          13322,
+          12584,
+          15091,
+          13550
+        ],
+        "regions": 4
+      },
+      "PHerc0500P2-B": {
+        "chosen": [
+          13620
+        ],
+        "greedy": [
+          13620
+        ],
+        "possible": [
+          13620
+        ],
+        "regions": 1
+      },
+      "PHerc0500P2-C": {
+        "chosen": [
+          14952
+        ],
+        "greedy": [
+          14952
+        ],
+        "possible": [
+          14952
+        ],
+        "regions": 1
+      },
+      "PHerc0841": {
+        "chosen": [
+          14161,
+          13124,
+          11748,
+          14074
+        ],
+        "greedy": [
+          14161,
+          13124,
+          0,
+          14074
+        ],
+        "possible": [
+          14161,
+          13124,
+          11748,
+          14074
+        ],
+        "regions": 4
+      },
+      "PHerc0841-A": {
+        "chosen": [
+          15055,
+          13111
+        ],
+        "greedy": [
+          15055,
+          13111
+        ],
+        "possible": [
+          15055,
+          13111
+        ],
+        "regions": 2
+      },
+      "PHerc0841-B": {
+        "chosen": [
+          13805
+        ],
+        "greedy": [
+          13805
+        ],
+        "possible": [
+          13805
+        ],
+        "regions": 1
+      }
+    },
+    "condition": "One slot per component",
+    "measurement": "Regions touched and regions reaching their largest allowed support",
+    "method": "Prioritize smaller 8-connected supervised regions",
+    "reference": "Equal-budget marginal ink coverage"
+  },
+  "D05": {
+    "cases": {
+      "PHerc0009B": {
+        "anchors": 8,
+        "available": 302,
+        "limited": {
+          "fit": 26.725968371074543,
+          "reader_false_positives": 2934,
+          "test": 26.920174996284857,
+          "unique_pixels": 64512,
+          "xy": 181.30533652049428
+        },
+        "nearest": {
+          "fit": 43.056871255688236,
+          "reader_false_positives": 4196,
+          "test": 44.45391126705384,
+          "unique_pixels": 67584,
+          "xy": 128.53430099347725
+        },
+        "scalar": {
+          "fit": 39.871691473334224,
+          "reader_false_positives": 4538,
+          "test": 41.54874369065161,
+          "unique_pixels": 73728,
+          "xy": 622.7210876039816
+        },
+        "unrestricted": {
+          "fit": 19.654011188299275,
+          "reader_false_positives": 4739,
+          "test": 19.974495008497712,
+          "unique_pixels": 67584,
+          "xy": 590.549096362882
+        }
+      },
+      "PHerc0500P2": {
+        "anchors": 8,
+        "available": 254,
+        "limited": {
+          "fit": 18.516402690844235,
+          "reader_false_positives": 1209,
+          "test": 19.055924305862685,
+          "unique_pixels": 54272,
+          "xy": 184.1279678453414
+        },
+        "nearest": {
+          "fit": 30.71266653206615,
+          "reader_false_positives": 0,
+          "test": 29.928944242878824,
+          "unique_pixels": 61440,
+          "xy": 131.31070565869774
+        },
+        "scalar": {
+          "fit": 27.476362723308263,
+          "reader_false_positives": 1702,
+          "test": 28.20444167273086,
+          "unique_pixels": 49152,
+          "xy": 437.14061892715927
+        },
+        "unrestricted": {
+          "fit": 16.895797260463,
+          "reader_false_positives": 2968,
+          "test": 17.35046527964946,
+          "unique_pixels": 61440,
+          "xy": 260.5580410747971
+        }
+      },
+      "PHerc0500P2-A": {
+        "anchors": 8,
+        "available": 190,
+        "limited": {
+          "fit": 20.85444740508356,
+          "reader_false_positives": 130,
+          "test": 20.334908080037682,
+          "unique_pixels": 55296,
+          "xy": 178.82710719367088
+        },
+        "nearest": {
+          "fit": 44.49010581654838,
+          "reader_false_positives": 1822,
+          "test": 44.051915887793356,
+          "unique_pixels": 69632,
+          "xy": 133.12526324374815
+        },
+        "scalar": {
+          "fit": 34.82008614110658,
+          "reader_false_positives": 0,
+          "test": 36.45178522959087,
+          "unique_pixels": 63488,
+          "xy": 457.1673013130461
+        },
+        "unrestricted": {
+          "fit": 17.532070237487993,
+          "reader_false_positives": 1382,
+          "test": 17.138173496134538,
+          "unique_pixels": 55296,
+          "xy": 380.0626485108337
+        }
+      },
+      "PHerc0500P2-B": {
+        "anchors": 8,
+        "available": 52,
+        "limited": {
+          "fit": 20.91850607488857,
+          "reader_false_positives": 0,
+          "test": 20.624552813187687,
+          "unique_pixels": 52224,
+          "xy": 184.25969913428168
+        },
+        "nearest": {
+          "fit": 34.36520395189434,
+          "reader_false_positives": 202,
+          "test": 34.33296996810334,
+          "unique_pixels": 47104,
+          "xy": 132.52579310722865
+        },
+        "scalar": {
+          "fit": 20.332151853378356,
+          "reader_false_positives": 0,
+          "test": 20.020507323598576,
+          "unique_pixels": 36864,
+          "xy": 292.99625416246715
+        },
+        "unrestricted": {
+          "fit": 17.05538330434191,
+          "reader_false_positives": 0,
+          "test": 16.692839041202,
+          "unique_pixels": 47104,
+          "xy": 276.48074782009337
+        }
+      },
+      "PHerc0500P2-C": {
+        "anchors": 8,
+        "available": 19,
+        "limited": {
+          "fit": 67.65421221926849,
+          "reader_false_positives": 6792,
+          "test": 68.11151975855952,
+          "unique_pixels": 34816,
+          "xy": 299.2823081523218
+        },
+        "nearest": {
+          "fit": 84.1424186325556,
+          "reader_false_positives": 1752,
+          "test": 85.09903459286987,
+          "unique_pixels": 28672,
+          "xy": 199.57494787521603
+        },
+        "scalar": {
+          "fit": 68.71403427771008,
+          "reader_false_positives": 5318,
+          "test": 69.30569918273284,
+          "unique_pixels": 31744,
+          "xy": 316.47473811300495
+        },
+        "unrestricted": {
+          "fit": 67.00782011710739,
+          "reader_false_positives": 5537,
+          "test": 67.25201199528838,
+          "unique_pixels": 34816,
+          "xy": 316.6612407103425
+        }
+      },
+      "PHerc0841": {
+        "anchors": 8,
+        "available": 228,
+        "limited": {
+          "fit": 32.210338779213856,
+          "reader_false_positives": 670,
+          "test": 29.829679782514845,
+          "unique_pixels": 71680,
+          "xy": 184.29319687847197
+        },
+        "nearest": {
+          "fit": 56.66216176809231,
+          "reader_false_positives": 893,
+          "test": 55.67894840885306,
+          "unique_pixels": 44032,
+          "xy": 124.84441020371192
+        },
+        "scalar": {
+          "fit": 57.15887597469566,
+          "reader_false_positives": 2603,
+          "test": 55.71667727262398,
+          "unique_pixels": 63488,
+          "xy": 344.1190712082242
+        },
+        "unrestricted": {
+          "fit": 26.85327887712198,
+          "reader_false_positives": 670,
+          "test": 24.458732409182392,
+          "unique_pixels": 67584,
+          "xy": 331.99836640151557
+        }
+      },
+      "PHerc0841-A": {
+        "anchors": 8,
+        "available": 62,
+        "limited": {
+          "fit": 26.0115098177586,
+          "reader_false_positives": 1507,
+          "test": 26.84584996799051,
+          "unique_pixels": 40960,
+          "xy": 283.6882026212154
+        },
+        "nearest": {
+          "fit": 60.738033046578096,
+          "reader_false_positives": 2931,
+          "test": 59.39947075855814,
+          "unique_pixels": 57344,
+          "xy": 213.82152028605537
+        },
+        "scalar": {
+          "fit": 35.245072761661845,
+          "reader_false_positives": 219,
+          "test": 34.89229270536464,
+          "unique_pixels": 52224,
+          "xy": 277.71705601794685
+        },
+        "unrestricted": {
+          "fit": 26.0115098177586,
+          "reader_false_positives": 1507,
+          "test": 26.84584996799051,
+          "unique_pixels": 40960,
+          "xy": 283.6882026212154
+        }
+      },
+      "PHerc0841-B": {
+        "anchors": 8,
+        "available": 13,
+        "limited": {
+          "fit": 34.10736149636813,
+          "reader_false_positives": 0,
+          "test": 35.78493652250771,
+          "unique_pixels": 46080,
+          "xy": 168.711173149103
+        },
+        "nearest": {
+          "fit": 39.86065117260648,
+          "reader_false_positives": 0,
+          "test": 39.53003780610064,
+          "unique_pixels": 43008,
+          "xy": 126.04365968240796
+        },
+        "scalar": {
+          "fit": 42.0698689701817,
+          "reader_false_positives": 0,
+          "test": 41.8651764951982,
+          "unique_pixels": 43008,
+          "xy": 176.62025149518982
+        },
+        "unrestricted": {
+          "fit": 34.00898014522879,
+          "reader_false_positives": 0,
+          "test": 35.53214478862647,
+          "unique_pixels": 46080,
+          "xy": 196.13275582967063
+        }
+      }
+    },
+    "condition": "Eight 96 px anchors, 12 even-indexed planes for fitting",
+    "measurement": "Mean withheld odd-plane distance and mean XY separation",
+    "method": "Spatially constrained CT matching",
+    "reference": "Nearest assignment and unrestricted CT assignment"
+  },
+  "D06": {
+    "cases": {
+      "PHerc0009B": {
+        "max_repeats": 9,
+        "reader_sha256": "4d3ee94710c6b52c36e490bac7d4e24200839dd326708d3a30f994c4fec5e364",
+        "repeated_errors": 146695,
+        "repeated_valid": 786432,
+        "unique_errors": 47839,
+        "unique_valid": 254976,
+        "weighted_rate": 0.1876215800702811
+      },
+      "PHerc0500P2": {
+        "max_repeats": 12,
+        "reader_sha256": "ecf10b6e7e7bd621480e92e7b1cb2623a79e6cfabd4a270859ad0df22d07d27f",
+        "repeated_errors": 210952,
+        "repeated_valid": 786432,
+        "unique_errors": 44826,
+        "unique_valid": 193536,
+        "weighted_rate": 0.23161582341269846
+      },
+      "PHerc0500P2-A": {
+        "max_repeats": 13,
+        "reader_sha256": "963904fc61db1ca779b8742b65691749c91175a142b208654bb70959119159d0",
+        "repeated_errors": 98750,
+        "repeated_valid": 786432,
+        "unique_errors": 31737,
+        "unique_valid": 212992,
+        "weighted_rate": 0.14900559645432698
+      },
+      "PHerc0500P2-B": {
+        "max_repeats": 16,
+        "reader_sha256": "8f119de0097f02a3f8a3ad535315415ed1b91a2fb43497f7d704c51f82750f73",
+        "repeated_errors": 256135,
+        "repeated_valid": 784949,
+        "unique_errors": 26009,
+        "unique_valid": 115702,
+        "weighted_rate": 0.22479300271386835
+      },
+      "PHerc0500P2-C": {
+        "max_repeats": 16,
+        "reader_sha256": "8cad46aa8963f48e1f98cc9eb6efa66d69967bf50dcfefae9d89e5e454e1528a",
+        "repeated_errors": 249175,
+        "repeated_valid": 756458,
+        "unique_errors": 27524,
+        "unique_valid": 101471,
+        "weighted_rate": 0.27124991376846586
+      },
+      "PHerc0841": {
+        "max_repeats": 11,
+        "reader_sha256": "0f5047f95759e27819ad7bae10dfa04e324961352d3222395e8b74daa3446547",
+        "repeated_errors": 184453,
+        "repeated_valid": 784247,
+        "unique_errors": 51537,
+        "unique_valid": 212869,
+        "weighted_rate": 0.2421066477504945
+      },
+      "PHerc0841-A": {
+        "max_repeats": 16,
+        "reader_sha256": "e087fe712b184e3df07b887d248b162b805a35c372be015c367116c67c0a78ae",
+        "repeated_errors": 169349,
+        "repeated_valid": 783299,
+        "unique_errors": 34946,
+        "unique_valid": 156718,
+        "weighted_rate": 0.22298651080284332
+      },
+      "PHerc0841-B": {
+        "max_repeats": 15,
+        "reader_sha256": "6d4ef8cc4e06a0661275655829bf5d8ed8b7f3fe42d02f360117d725ec38dd62",
+        "repeated_errors": 90971,
+        "repeated_valid": 767419,
+        "unique_errors": 13536,
+        "unique_valid": 119805,
+        "weighted_rate": 0.11298359834731439
+      }
+    },
+    "condition": "48 high-density windows, fixed Reader threshold 128",
+    "measurement": "Absolute error in duplicated-pixel disagreement fraction",
+    "method": "Reciprocal visit weighting",
+    "reference": "Direct supervised union of identical Reader predictions"
+  },
+  "D07": {
+    "cases": {
+      "PHerc0009B": {
+        "checked_values": 4718592,
+        "depth": 109,
+        "differences": 0,
+        "full": 64,
+        "repeated": 34,
+        "sampled": 12,
+        "shared": 31
+      },
+      "PHerc0500P2": {
+        "checked_values": 4718592,
+        "depth": 118,
+        "differences": 0,
+        "full": 64,
+        "repeated": 31,
+        "sampled": 12,
+        "shared": 24
+      },
+      "PHerc0500P2-A": {
+        "checked_values": 4718592,
+        "depth": 118,
+        "differences": 0,
+        "full": 64,
+        "repeated": 33,
+        "sampled": 12,
+        "shared": 25
+      },
+      "PHerc0500P2-B": {
+        "checked_values": 3145728,
+        "depth": 118,
+        "differences": 0,
+        "full": 64,
+        "repeated": 22,
+        "sampled": 8,
+        "shared": 11
+      },
+      "PHerc0500P2-C": {
+        "checked_values": 3932160,
+        "depth": 118,
+        "differences": 0,
+        "full": 64,
+        "repeated": 30,
+        "sampled": 10,
+        "shared": 10
+      },
+      "PHerc0841": {
+        "checked_values": 4718592,
+        "depth": 109,
+        "differences": 0,
+        "full": 64,
+        "repeated": 31,
+        "sampled": 12,
+        "shared": 25
+      },
+      "PHerc0841-A": {
+        "checked_values": 4718592,
+        "depth": 109,
+        "differences": 0,
+        "full": 64,
+        "repeated": 37,
+        "sampled": 12,
+        "shared": 20
+      },
+      "PHerc0841-B": {
+        "checked_values": 3932160,
+        "depth": 109,
+        "differences": 0,
+        "full": 64,
+        "repeated": 31,
+        "sampled": 10,
+        "shared": 12
+      }
+    },
+    "condition": "Four source planes per pooled plane, cropped CT",
+    "measurement": "Full native XY blocks needed and exact byte matches",
+    "method": "Pool each requested native block once",
+    "reference": "All 64 blocks and per-window block requests"
+  },
+  "D08": {
+    "cases": {
+      "PHerc0009B": {
+        "column": 45,
+        "greedy": 50,
+        "refined": 39,
+        "row": 54,
+        "verified": 48
+      },
+      "PHerc0500P2": {
+        "column": 36,
+        "greedy": 42,
+        "refined": 36,
+        "row": 45,
+        "verified": 48
+      },
+      "PHerc0500P2-A": {
+        "column": 44,
+        "greedy": 40,
+        "refined": 37,
+        "row": 57,
+        "verified": 48
+      },
+      "PHerc0500P2-B": {
+        "column": 33,
+        "greedy": 34,
+        "refined": 30,
+        "row": 40,
+        "verified": 48
+      },
+      "PHerc0500P2-C": {
+        "column": 39,
+        "greedy": 32,
+        "refined": 26,
+        "row": 31,
+        "verified": 48
+      },
+      "PHerc0841": {
+        "column": 38,
+        "greedy": 47,
+        "refined": 36,
+        "row": 44,
+        "verified": 48
+      },
+      "PHerc0841-A": {
+        "column": 43,
+        "greedy": 41,
+        "refined": 30,
+        "row": 47,
+        "verified": 48
+      },
+      "PHerc0841-B": {
+        "column": 38,
+        "greedy": 30,
+        "refined": 30,
+        "row": 43,
+        "verified": 48
+      }
+    },
+    "condition": "Same 48 windows, eight per batch",
+    "measurement": "Distinct chunk addresses summed over batches and identical Villa reads",
+    "method": "Order batches by shared reads then exchange across batches",
+    "reference": "Row order, column order and greedy scheduling"
+  },
+  "D09": {
+    "cases": {
+      "PHerc0009B": {
+        "dense": {
+          "independent": 16934447,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 5540801,
+          "sqlite": 9027584,
+          "tiles": 5540801
+        },
+        "sparse": {
+          "independent": 4236018,
+          "layout": "independent",
+          "raw": 4915200,
+          "samples": 12,
+          "saved_bytes": 4236018,
+          "sqlite": 7688192,
+          "tiles": 4274908
+        }
+      },
+      "PHerc0500P2": {
+        "dense": {
+          "independent": 14326565,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 3589175,
+          "sqlite": 6033408,
+          "tiles": 3589175
+        },
+        "sparse": {
+          "independent": 3610051,
+          "layout": "independent",
+          "raw": 4915200,
+          "samples": 12,
+          "saved_bytes": 3610051,
+          "sqlite": 6963200,
+          "tiles": 3689981
+        }
+      },
+      "PHerc0500P2-A": {
+        "dense": {
+          "independent": 13953029,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 3839544,
+          "sqlite": 6963200,
+          "tiles": 3839544
+        },
+        "sparse": {
+          "independent": 3506118,
+          "layout": "independent",
+          "raw": 4915200,
+          "samples": 12,
+          "saved_bytes": 3506118,
+          "sqlite": 6135808,
+          "tiles": 3571579
+        }
+      },
+      "PHerc0500P2-B": {
+        "dense": {
+          "independent": 14702427,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 2240016,
+          "sqlite": 3653632,
+          "tiles": 2240016
+        },
+        "sparse": {
+          "independent": 1844286,
+          "layout": "independent",
+          "raw": 2457600,
+          "samples": 6,
+          "saved_bytes": 1844286,
+          "sqlite": 3235840,
+          "tiles": 1889710
+        }
+      },
+      "PHerc0500P2-C": {
+        "dense": {
+          "independent": 14212417,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 2237906,
+          "sqlite": 3448832,
+          "tiles": 2237906
+        },
+        "sparse": {
+          "independent": 1170421,
+          "layout": "independent",
+          "raw": 1638400,
+          "samples": 4,
+          "saved_bytes": 1170421,
+          "sqlite": 2621440,
+          "tiles": 1201051
+        }
+      },
+      "PHerc0841": {
+        "dense": {
+          "independent": 15775324,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 4377156,
+          "sqlite": 7475200,
+          "tiles": 4377156
+        },
+        "sparse": {
+          "independent": 3943308,
+          "layout": "independent",
+          "raw": 4915200,
+          "samples": 12,
+          "saved_bytes": 3943308,
+          "sqlite": 6860800,
+          "tiles": 4018044
+        }
+      },
+      "PHerc0841-A": {
+        "dense": {
+          "independent": 15468060,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 3174219,
+          "sqlite": 5103616,
+          "tiles": 3174219
+        },
+        "sparse": {
+          "independent": 2909180,
+          "layout": "independent",
+          "raw": 3686400,
+          "samples": 9,
+          "saved_bytes": 2909180,
+          "sqlite": 5206016,
+          "tiles": 2960730
+        }
+      },
+      "PHerc0841-B": {
+        "dense": {
+          "independent": 15637610,
+          "layout": "tiles",
+          "raw": 19660800,
+          "samples": 48,
+          "saved_bytes": 2620295,
+          "sqlite": 3858432,
+          "tiles": 2620295
+        },
+        "sparse": {
+          "independent": 1631361,
+          "layout": "independent",
+          "raw": 2048000,
+          "samples": 5,
+          "saved_bytes": 1631361,
+          "sqlite": 3448832,
+          "tiles": 1659925
+        }
+      }
+    },
+    "condition": "48 dense fields or sparse disjoint fields",
+    "measurement": "Archive bytes including index, all sampled arrays restored",
+    "method": "Choose smaller read-only compressed layout",
+    "reference": "Same DEFLATE codec applied independently to each field"
+  },
+  "D10": {
+    "cases": {
+      "PHerc0009B": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0500P2": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0500P2-A": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0500P2-B": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0500P2-C": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 9,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0841": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0841-A": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 9,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      },
+      "PHerc0841-B": {
+        "concurrent": [
+          "commit",
+          "revision conflict"
+        ],
+        "stale_after_undo_accepted_without_token": true,
+        "stale_after_undo_with_token": false,
+        "tiles": 6,
+        "unchanged_after_rollback": true,
+        "verified_after_edit_and_undo": 48
+      }
+    },
+    "condition": "Controlled local edits only",
+    "measurement": "Conflicting writers, stale retries and unchanged rollback",
+    "method": "Transactional revisions shared by sampled windows",
+    "reference": "Value-only edit after undo"
+  }
+}

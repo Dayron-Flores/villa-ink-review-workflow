@@ -1,0 +1,8 @@
+test_diagonal_bridge_and_hole (test_production.TestBands.test_diagonal_bridge_and_hole) ... ok
+test_mask_runs_and_negative_rejection (test_production.TestBands.test_mask_runs_and_negative_rejection) ... ok
+test_random_partitions (test_production.TestBands.test_random_partitions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.081s
+
+OK

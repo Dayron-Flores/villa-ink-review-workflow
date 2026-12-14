@@ -1,0 +1,11 @@
+.......................                                                  [100%]
+23 passed in 1.05s
+PHerc0009B complete
+PHerc0500P2 complete
+PHerc0841 complete
+PHerc0500P2-A complete
+PHerc0500P2-B complete
+PHerc0500P2-C complete
+PHerc0841-A complete
+PHerc0841-B complete
+D01–D10 verified across 8 regions. Sum of median Villa read times in ms (row, planned, reused) [61.49, 63.73, 60.06]

@@ -1,0 +1,4 @@
+.......                                                                  [100%]
+7 passed in 0.67s
+Round trip checked with synthetic edits, original files unchanged.
+Bridge checks passed. Simulated edits, one changed training patch and 16 identical validation samples.

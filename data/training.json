@@ -1,0 +1,13 @@
+{
+  "batches": 6,
+  "examples": 24,
+  "optimizer_steps": 1,
+  "seed": 7,
+  "supervised_visits": 393216,
+  "unique_loss": 0.7196287972561507,
+  "unique_supervised": 318464,
+  "unweighted_gradient_error": 0.07358543664984774,
+  "unweighted_loss": 0.7320280237951273,
+  "weighted_gradient_error": 4.801714581503802e-15,
+  "weighted_loss": 0.7196287972561506
+}

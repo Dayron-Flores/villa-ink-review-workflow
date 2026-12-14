@@ -1,0 +1,52 @@
+{
+  "I01": {
+    "method": "Declare the full scale of a compressed uint16 probability TIFF and reconstruct float32.",
+    "condition": "Controlled external archive of the real central depth plane on each crop.",
+    "reference": "Unrounded plane and nearest-byte archive of that same plane."
+  },
+  "I02": {
+    "method": "Average normalized source planes before float32 TIFF export.",
+    "condition": "Three already assembled float32 maps, thresholds 0.40 through 0.60.",
+    "reference": "Float64 arithmetic with one float32 rounding. Compare both early and final byte conversion."
+  },
+  "I03": {
+    "method": "Require two observed sources and retain all positions meeting the quorum.",
+    "condition": "Controlled loss of the central tile at starts 3 and 4.",
+    "reference": "Direct support geometry and unchanged output outside both missing tile extents."
+  },
+  "I04": {
+    "method": "Read only the nine tiles from the previously frozen start-5 plan.",
+    "condition": "PHerc0500P2 calibration shown separately. Six other regions reuse the same 17-plane choice.",
+    "reference": "Mean of three depths, central start 4, start 3 and the original CLI bytes. Replayed all nine calls per transfer region separately."
+  },
+  "I05": {
+    "method": "Apply the unmodified linear crossfade across a 64-pixel overlap.",
+    "condition": "Jumps across every tile entry, midline and exit, in both axes. Score labeled positions separately.",
+    "reference": "Uniform overlap, hard midline cuts, and Gaussian tile weights with standard deviation 64."
+  },
+  "I06": {
+    "method": "Cache two interval bounds and query all-negative, split or all-positive decisions five times.",
+    "condition": "At least two valid sources and a satisfied quorum. Classification uses per-source float32 outputs.",
+    "reference": "Direct class comparisons on the three planes. Also test a margin detector allowed equally many flags."
+  },
+  "I07": {
+    "method": "Propagate the count of valid native pixels at each reduction.",
+    "condition": "Five SubIFDs for each 1021 by 1019 slice masked to its annotation footprint.",
+    "reference": "Direct native-pixel mean to tolerance 1e-7. Control gives equal mass to finite child averages."
+  },
+  "I08": {
+    "method": "Rank disjoint windows by class changes when migrating from the three-source mean to start 5.",
+    "condition": "Up to eight 128-pixel squares on each 8 by 8 grid. Rank before opening ink labels.",
+    "reference": "Mean spread, fused and native margin, coverage, uniform expectation. Supplemental controls are mean absolute change and the frozen risk table. Report losses and rescues separately."
+  },
+  "I09": {
+    "method": "Reconcile components across adjacent strips before filtering area.",
+    "condition": "Eight neighbors, 32, 65, 128 and 256 rows, minimum areas 1 and 128.",
+    "reference": "Whole-plane SciPy labels compared to both independent strips and the joined result."
+  },
+  "I10": {
+    "method": "Export selectable SVG paths along exact raster edges.",
+    "condition": "Render the full overlay and each object's alpha separately at native resolution in librsvg.",
+    "reference": "Native integer labels and direct placement of OpenCV contour vertices."
+  }
+}

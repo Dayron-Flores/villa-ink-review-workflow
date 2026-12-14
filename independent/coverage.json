@@ -1,0 +1,11 @@
+{
+  "nonempty_ct": 1025512,
+  "supervised_core": 348779,
+  "supervised_nonempty_core": 348779,
+  "supervised_nonempty_ct": 504226,
+  "supervised_outside_validation": 387191,
+  "supervised_validation": 117035,
+  "supervised_validation_core": 44228,
+  "supervision": 504226,
+  "validation": 117461
+}

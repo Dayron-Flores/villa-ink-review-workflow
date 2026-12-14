@@ -1,0 +1,32 @@
+{
+  "PHerc0841-A": {
+    "pooled": "bcc1dda8d95903ab631d072a61c47137c8003e05aee5de28c5cb67b97c4f577d",
+    "supervision": "da8625484d67644d87422f2ed87dffd978218e1e172cbbfd79d4a10c83d9fead",
+    "inklabels": "4fb39917402c35a570856e2683db660dfeea40010391477c715ff8498f464f17",
+    "validation": "cdb4631c916a081c0bf44731bd97c06a84a0c082d67f58c12c05294d0ac6c794"
+  },
+  "PHerc0841-B": {
+    "pooled": "f61b4a3215bc56494e7ee0cbbb08b3814c7ba8e049584536be5ec0ee8a3512e0",
+    "supervision": "9cfcfdb7e3a4ca5ce4c70bafec700930a56f50143ce57fbc250dc941920e88aa",
+    "inklabels": "b01d624de2b045408e0376df2f49917deeca41963f045f8601259379db2d6f63",
+    "validation": "cea4655c0cb426ee247a5748de1458b1de3576db659cccac5e65a56d8c759642"
+  },
+  "PHerc0500P2-A": {
+    "pooled": "97b3169f64054982b8b70a0ad6cc31910fe042220965e2d00ca9d6b1f8ad8682",
+    "supervision": "3a8f0d8e917ca3abefe97df295860fa1b8298680e940817c07aee65b8e1e1ade",
+    "inklabels": "4fff0a8e2dea48f49142580683e4ba36bd98529fbe9d30c25ff2ac9959c6e72e",
+    "validation": "f5fb04aa5b882706b9309e885f19477261336ef76a150c3b4d3489dfac3953ec"
+  },
+  "PHerc0500P2-B": {
+    "pooled": "7192f1bcb9680e5a9b6af24f883986ed1772baa47be017b6aee23516ddde2bfe",
+    "supervision": "4fb0b1c4a53cbdff272c790b602e7cade8b610ede9ac798f5540b654ba43b569",
+    "inklabels": "ade66da524a367efe616e6a2003259f2199d1e83bacd8a6a6b14a89e96bcc609",
+    "validation": "9e73127dbe663c4c2ab7ab5774dbcdfd46c9b985e57078f7bb3bd2b26b528c2b"
+  },
+  "PHerc0500P2-C": {
+    "pooled": "1dd6117b31b4e023cb9cf583b198114c37b4111a619335503c2e6a4712e61bb9",
+    "supervision": "e1eb48642dc7165e93f9e80c4bf66e5fa0bf24106fa00d2b0a6648f85f7dbf1a",
+    "inklabels": "acff2bbd26c546dca4628c50fbb230346601f04ce8b5d947ced3c8ccef2491e8",
+    "validation": "c1d80af7bd482b57db24c4138b527a07e87482508145bc37a0093b6595703ce4"
+  }
+}

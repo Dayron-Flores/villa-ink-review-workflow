@@ -1,0 +1,306 @@
+{
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/inklabels.zarr/0/c/0/0": {
+    "sha256": "df1e23d4910b91d55ad11f8b5352fd328ed32de3ee43fcfb39f6cd139eabe766",
+    "size": 28958
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/inklabels.zarr/0/zarr.json": {
+    "sha256": "25491bef057da8adba6063c545aceea2c3cd1e64986d7ba51ecee16e29fc9b5a",
+    "size": 1216
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/inklabels.zarr/zarr.json": {
+    "sha256": "755f62b5dc2e49731c4da608fa0349ab1273ea0297c273812e114f0bfb22d56d",
+    "size": 2983
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/supervision.zarr/0/c/0/0": {
+    "sha256": "3e4ed57bdbcdd10cbd7776ed57cf8866c4eab3d4cba067c83ee2a1a8f52eb236",
+    "size": 24874
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/supervision.zarr/0/zarr.json": {
+    "sha256": "25491bef057da8adba6063c545aceea2c3cd1e64986d7ba51ecee16e29fc9b5a",
+    "size": 1216
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/supervision.zarr/zarr.json": {
+    "sha256": "8f172aa949c363a86199bfe776ef9b1f7ff214576dc0c738a0a39f14987d7629",
+    "size": 2998
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/validation.zarr/0/c/0/0": {
+    "sha256": "bc166fa33438afc01aa619b3b687c774c0b5c5886bd0e565a9b3f94ae662ee38",
+    "size": 14482
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/validation.zarr/0/zarr.json": {
+    "sha256": "25491bef057da8adba6063c545aceea2c3cd1e64986d7ba51ecee16e29fc9b5a",
+    "size": 1216
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/validation.zarr/zarr.json": {
+    "sha256": "72be144b7b5abeb61b925d74a19c0f54862fe42931d73c9276bc5451b6239986",
+    "size": 2993
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/.zattrs": {
+    "sha256": "b2f95a926b15c680a6b8a957a56f08a0633773a5bb38c78a985262fdf29c23db",
+    "size": 3467
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/.zarray": {
+    "sha256": "d17fffb18df9e82ad71acf20cad588974b0942111edaebbdce5a6af4209e7b7f",
+    "size": 207
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/.zarray": {
+    "sha256": "fa8593eb1bacda3ef5dd64a4e50641e9e8016d628804db783bb5ab35bab65eb0",
+    "size": 206
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/2": {
+    "sha256": "fceb783093fff8b4ac619b55227adb388968b244c1bac1acb0a860b46f1936ef",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/3": {
+    "sha256": "888fc7228a212b52103621a31e56b05dbc6d66c05a59f9b01f61c4b836810029",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/4": {
+    "sha256": "b03b68e525ec857aa6720b68bd6507eb404bc1d1971efff1258872da5f03e282",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/5": {
+    "sha256": "9fbc9c7115467a2ef364e043ed9cd39b71d4ff79fa0b3c4a9bec787069646317",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/6": {
+    "sha256": "e69cc1bd196bc8cca794f297ac7295caa8873cf4a8b4b89da85fd36eb4da7f91",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/7": {
+    "sha256": "91592250cf2a22d6fb2e3ac2e2003715f5979fd94eff47d31ee9cf4ab879fd09",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/8": {
+    "sha256": "3268f46b1d11cd2c6ecd5deae8a989564d257396e736f091a4836e3eb1820480",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/10/9": {
+    "sha256": "e2bba81846e3d41516e285ea58c310664db0e7ab9b718e1c4669aff4ef8ae7e1",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/2": {
+    "sha256": "96d584f2b5ddf177ae2b96af9e7d122aca283d47ab78ae19ac65110bfc57df1f",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/3": {
+    "sha256": "cc05bf55212ed69213c019501591c15f0d3a0326ae90e67b82d48b8185ff1012",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/4": {
+    "sha256": "02ff8f613f449f960fe62143fd316edd7da96bc1041e32037a670c7cbe326a99",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/5": {
+    "sha256": "7c1e3d8fdffc9cb8a155cc538197113577c57af083d6eb6058c80b53a7aa1527",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/6": {
+    "sha256": "87a9ec4b35c976bf0fe4134962afb549ad2c18f5f82230a05697dee4fafd5731",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/7": {
+    "sha256": "bc1d18727cfa97e53162d8303a479277e535975d9dff7bb6ddd548ca6528716e",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/8": {
+    "sha256": "2efc4217bf7aafd439e79477cfa2f21776fd83dfb5e28a9878cd3be371c27fb4",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/11/9": {
+    "sha256": "67007c9d08a912f6ff9ace5326fe4a0a9c5c62386598d3ccf7d5994caa062417",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/2": {
+    "sha256": "7361f0ab59eb024fa1e33e110fad7250608faf4124d52b2a535abfa808d9e436",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/3": {
+    "sha256": "2396b1659c8cd24b9fcca525fb9577a73a3ca3b3606edea4d99ee08443cebdaf",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/4": {
+    "sha256": "b3cab49995047e39278ab66e872311b882248ec5ce4e5bdfa46cc870428900e3",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/5": {
+    "sha256": "122ab1fd1e12ef8accf295e0f822cbe93777963b35cfc32171a5cb045c0f8b0d",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/6": {
+    "sha256": "09be3f182409dfac65455ba457a743a7a79244d2e9e2825af7fe1d7db82aca5f",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/7": {
+    "sha256": "c4a147e36ae1dac52245f458aed54b20644df265f717d7fe1126db01a8cfccc7",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/8": {
+    "sha256": "407d6db7c55306ebe406bbe4fe86cad05d498812af635b9d251ebeed3532aea9",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/12/9": {
+    "sha256": "896e1b6ebfd4d68ed3f1d93186693f164ca4f41a58dd5187e3354805402b037b",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/2": {
+    "sha256": "3ee6b82ecccd6d4c95ddc4611a441d637df39c9ee1a8d1e59916f35717cf7fed",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/3": {
+    "sha256": "f7d4dfd19165faaecb56d2b8db562cf789123407150f385919ea870ebaf63956",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/4": {
+    "sha256": "edbd028ca43ef5e988c114ea4848ebc1a2acb9ccf119ed5ca6d4ef77e9dea6b8",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/5": {
+    "sha256": "b719d2319c1c36ccbfe923d47fceb852012326d481fd8c4a8e464d724a7d5a56",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/6": {
+    "sha256": "912c45169ba80fd0b28ba2f492e14801c37dd36e0451901685c1b00da47e96cb",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/7": {
+    "sha256": "be96e8c7324d2d136db72e8be4d6fab945417ff272f47559734f6c1b0c2315d3",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/8": {
+    "sha256": "b4622187fb740c6648346fe16d79bd0d055b0feea93314f487f959f1338c4748",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/13/9": {
+    "sha256": "18e3254680957bb17211f6ffaaf694b96c1f012d42a336068f42e104681f1cab",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/2": {
+    "sha256": "9e191cffe71a9831b6aa8e50a18ee35b29d4c62aba991cc58f74557f2050ea35",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/3": {
+    "sha256": "6641276cbe02e5ac11f924ed2c0785dad6de6bb1dc36094d131ba771f214d794",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/4": {
+    "sha256": "ec5c5ff1eef5fa481cc17379df5d88e80ec9e86d9bceed71b09096990b756907",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/5": {
+    "sha256": "c0eaf961a5b9574da91863d79df17ab8707aca9dd4470db96bd8df461a2cfc32",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/6": {
+    "sha256": "8d6b4fae31178819c2dba7a29066837ef8bd0acdff08f1f34bb15245144d8a16",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/7": {
+    "sha256": "489901f58bfaa41c4c3a746346aebdf21da9ba828d36e86f6ba2c901b7fa5835",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/8": {
+    "sha256": "c9b5f8758f20fa3ab6748d90c769ebbbc0853cd942704ac287b7d1b8abbcc0b3",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/14/9": {
+    "sha256": "11b2d3b8dc57b3fa176b2a44fedd49ed5c1ed2dbf88eb94f8fb3301232db2298",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/2": {
+    "sha256": "30f2d4a9bcd5919cb38bebfbd905fd04fb6b9f231c0a1050294ea431e7083b28",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/3": {
+    "sha256": "e1d967448fae0e19db4e20ac3997dc76739bacb623ca4da90ce31e368760455c",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/4": {
+    "sha256": "15a6524711125620eaf049ccf9dd7e66a597f99a085d53a87f2f013678c0e1b6",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/5": {
+    "sha256": "3930274d1e31b3514ab1196a48a2ee9c238ca779ba06d9c91184d1b02ebe54b4",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/6": {
+    "sha256": "1136e47bafd12405b6a845273e53b1fcab4fa2ef8fb643bc88e483d535695138",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/7": {
+    "sha256": "37051fe40c37d3be0d184337ff994ab9f38823d41d7d77b371fc3fc9ff214759",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/8": {
+    "sha256": "72ff101517180d1a54d6329d6686234a123d246ab83a1ccdc772d497f633cf83",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/7/9": {
+    "sha256": "ae2c69fd107bdf6644ecc99f1a46c0916b2733fb0fb5f35fe0fcbf97c7b060d4",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/2": {
+    "sha256": "39bb7556766b63a4461c42ef8a4de30fb71e51f820d3d142b534b270ba9d0065",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/3": {
+    "sha256": "2a3bb8c7a42e3d84a106ba8e3122ec97364a800c47a99c4c1fedecf0e48a7c94",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/4": {
+    "sha256": "0a78e67d0ab0cedb78eeafced25f6d7314dd4c727f6cdbed6f05f377201cc69b",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/5": {
+    "sha256": "31847f808ea5f4d63da6a75df2258b68d5fefe61da30fb7b6582cb090d9a36e9",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/6": {
+    "sha256": "22f4754fed4a4a00a42208d791faba8a42e5173bd2fce54564aed8c0103a2cba",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/7": {
+    "sha256": "e76e12f8db86e03f68daf5d25d57033595dd3bf86188227013dbe08314e350ba",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/8": {
+    "sha256": "c8816a61e7cf5495353a02aeeaf4fbc3a0b683a7ec787a3e1e285ea2658358cc",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/8/9": {
+    "sha256": "d9126e95db284d938c22ac001e931a02a1c7027630c1f0c84d11ae9499226938",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/2": {
+    "sha256": "4d269d0247122633f45be570e69b304b56df695eb37d722ef636a58cc182e112",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/3": {
+    "sha256": "c83247644a04c402dea5278ee282704b085a483d1b5bb461533558e4673e0c4b",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/4": {
+    "sha256": "4252407008da84f6b187fcb604cef9a851ee04cea8b20338e7a3dca72c28c4e6",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/5": {
+    "sha256": "71c7c2f4cdc6b47e269fee76f7d45a3952f87a73a0809fc27599be24da181800",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/6": {
+    "sha256": "1e1a3bcefabc4a68ba30f45a869f0f9a0167dc01d56513fa588d2ce92a7f9abb",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/7": {
+    "sha256": "ac7ed779b2df99330414277678788f210480fca87955c7b5572748f326005d17",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/8": {
+    "sha256": "40072281ad972fcc72c7909122c45a96fc7a266e79f81c76082d4cffd5988887",
+    "size": 1785856
+  },
+  "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/9/9": {
+    "sha256": "9c1b66b3c057e6b554914e6c7e3df297edbb86da230e08fcb02b75630353955a",
+    "size": 1785856
+  }
+}

@@ -1,0 +1,2933 @@
+{
+  "I01": {
+    "method": "Declare the full scale of a compressed uint16 probability TIFF and reconstruct float32.",
+    "condition": "Controlled external archive of the real central depth plane on each crop.",
+    "reference": "Unrounded plane and nearest-byte archive of that same plane.",
+    "cases": {
+      "PHerc0500P2": {
+        "pixels": 1048576,
+        "byte_mae": 0.000981099340315718,
+        "unorm_mae": 3.817068255260051e-06,
+        "worst_error": 7.655070378143058e-06,
+        "decode_errors": 0
+      },
+      "PHerc0841": {
+        "pixels": 1048576,
+        "byte_mae": 0.000981537492136077,
+        "unorm_mae": 3.816546461503585e-06,
+        "worst_error": 7.656216621354517e-06,
+        "decode_errors": 0
+      },
+      "PHerc0500P2-A": {
+        "pixels": 1048576,
+        "byte_mae": 0.0009817343121276928,
+        "unorm_mae": 3.8125587866825255e-06,
+        "worst_error": 7.6569043673258e-06,
+        "decode_errors": 0
+      },
+      "PHerc0500P2-B": {
+        "pixels": 1048576,
+        "byte_mae": 0.0009812125528023373,
+        "unorm_mae": 3.8142556046045595e-06,
+        "worst_error": 7.659196853637695e-06,
+        "decode_errors": 0
+      },
+      "PHerc0500P2-C": {
+        "pixels": 1048576,
+        "byte_mae": 0.000983034810727756,
+        "unorm_mae": 3.812317830665681e-06,
+        "worst_error": 7.65415338366271e-06,
+        "decode_errors": 0
+      },
+      "PHerc0841-A": {
+        "pixels": 1048576,
+        "byte_mae": 0.0009869090029277665,
+        "unorm_mae": 3.812924048711807e-06,
+        "worst_error": 7.6569043673258e-06,
+        "decode_errors": 0
+      },
+      "PHerc0841-B": {
+        "pixels": 1048576,
+        "byte_mae": 0.000979406270714294,
+        "unorm_mae": 3.815552748971464e-06,
+        "worst_error": 7.6569043673258e-06,
+        "decode_errors": 0
+      }
+    },
+    "measurement": {
+      "pixels": 7340032,
+      "decode_errors": 0,
+      "byte_mae": 0.0009821333973930916,
+      "unorm_mae": 3.814460533771382e-06,
+      "worst": 7.659196853637695e-06
+    }
+  },
+  "I02": {
+    "method": "Average normalized source planes before float32 TIFF export.",
+    "condition": "Three already assembled float32 maps, thresholds 0.40 through 0.60.",
+    "reference": "Float64 arithmetic with one float32 rounding. Compare both early and final byte conversion.",
+    "cases": {
+      "PHerc0500P2": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 1790,
+            "late": 1810,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 819,
+            "late": 822,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 239,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 407,
+            "late": 412,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 848,
+            "late": 865,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0841": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 2804,
+            "late": 2766,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 909,
+            "late": 912,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 324,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 491,
+            "late": 509,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 1079,
+            "late": 1058,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0500P2-A": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 1613,
+            "late": 1646,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 553,
+            "late": 547,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 211,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 440,
+            "late": 430,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 841,
+            "late": 842,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0500P2-B": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 1755,
+            "late": 1765,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 441,
+            "late": 437,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 126,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 252,
+            "late": 247,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 508,
+            "late": 505,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0500P2-C": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 2496,
+            "late": 2499,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 864,
+            "late": 875,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 226,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 298,
+            "late": 288,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 528,
+            "late": 536,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0841-A": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 1620,
+            "late": 1627,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 679,
+            "late": 669,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 182,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 432,
+            "late": 448,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 889,
+            "late": 869,
+            "stored": 0
+          }
+        ]
+      },
+      "PHerc0841-B": {
+        "float_errors": 0,
+        "cutoffs": [
+          {
+            "t": 0.4,
+            "early": 2850,
+            "late": 2812,
+            "stored": 0
+          },
+          {
+            "t": 0.45,
+            "early": 1253,
+            "late": 1250,
+            "stored": 0
+          },
+          {
+            "t": 0.5,
+            "early": 402,
+            "late": 0,
+            "stored": 0
+          },
+          {
+            "t": 0.55,
+            "early": 643,
+            "late": 641,
+            "stored": 0
+          },
+          {
+            "t": 0.6,
+            "early": 1153,
+            "late": 1149,
+            "stored": 0
+          }
+        ]
+      }
+    },
+    "measurement": {
+      "float_errors": 0,
+      "cutoffs": [
+        {
+          "t": 0.4,
+          "early": 14928,
+          "late": 14925,
+          "stored": 0
+        },
+        {
+          "t": 0.45,
+          "early": 5518,
+          "late": 5512,
+          "stored": 0
+        },
+        {
+          "t": 0.5,
+          "early": 1710,
+          "late": 0,
+          "stored": 0
+        },
+        {
+          "t": 0.55,
+          "early": 2963,
+          "late": 2975,
+          "stored": 0
+        },
+        {
+          "t": 0.6,
+          "early": 5846,
+          "late": 5824,
+          "stored": 0
+        }
+      ]
+    }
+  },
+  "I03": {
+    "method": "Require two observed sources and retain all positions meeting the quorum.",
+    "condition": "Controlled loss of the central tile at starts 3 and 4.",
+    "reference": "Direct support geometry and unchanged output outside both missing tile extents.",
+    "cases": {
+      "PHerc0500P2": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      },
+      "PHerc0841": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81919
+      },
+      "PHerc0500P2-A": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      },
+      "PHerc0500P2-B": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      },
+      "PHerc0500P2-C": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      },
+      "PHerc0841-A": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      },
+      "PHerc0841-B": {
+        "qualified_errors": 0,
+        "available_without_quorum": 1048576,
+        "qualified": 983040,
+        "rejected": 65536,
+        "count_errors": 0,
+        "invalid_scores": 0,
+        "untouched": 901120,
+        "untouched_errors": 0,
+        "overlap_changed": 81920
+      }
+    },
+    "measurement": {
+      "available_without_quorum": 7340032,
+      "qualified": 6881280,
+      "rejected": 458752,
+      "count_errors": 0,
+      "invalid_scores": 0,
+      "qualified_errors": 0,
+      "untouched": 6307840,
+      "untouched_errors": 0,
+      "overlap_changed": 573439
+    }
+  },
+  "I04": {
+    "method": "Read only the nine tiles from the previously frozen start-5 plan.",
+    "condition": "PHerc0500P2 calibration shown separately. Six other regions reuse the same 17-plane choice.",
+    "reference": "Mean of three depths, central start 4, start 3 and the original CLI bytes. Replayed all nine calls per transfer region separately.",
+    "cases": {
+      "PHerc0500P2": {
+        "labeled": 791774,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.11123293170057913,
+        "equal": 0.11259796012778929,
+        "native": 0.11115826265194315,
+        "depth3": 0.11710228676727652,
+        "center": 0.11156387159351709,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841": {
+        "labeled": 801675,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.11555521336944148,
+        "equal": 0.12026308916810109,
+        "native": 0.12692967459627466,
+        "depth3": 0.1260518320325038,
+        "center": 0.1218838925311127,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-A": {
+        "labeled": 730980,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.09503780252782018,
+        "equal": 0.09811990829961625,
+        "native": 0.10080859979843673,
+        "depth3": 0.10262824671730739,
+        "center": 0.09798112481549362,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-B": {
+        "labeled": 263583,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.10610387086175013,
+        "equal": 0.10996404235522299,
+        "native": 0.1118888358986723,
+        "depth3": 0.11366631472837074,
+        "center": 0.1111392146601272,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-C": {
+        "labeled": 166481,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.16101280876048718,
+        "equal": 0.15852068668099759,
+        "native": 0.16288442958673957,
+        "depth3": 0.15776998749695392,
+        "center": 0.15902433651477205,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841-A": {
+        "labeled": 389372,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.11529152160553824,
+        "equal": 0.12032578032759236,
+        "native": 0.11628214200322168,
+        "depth3": 0.1319170471912724,
+        "center": 0.11821108653568943,
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841-B": {
+        "labeled": 175381,
+        "calls_all": 27,
+        "calls_plan": 9,
+        "start": 5,
+        "selected": 0.09143883200576092,
+        "equal": 0.09118041567264713,
+        "native": 0.09211611192023546,
+        "depth3": 0.09087479097580282,
+        "center": 0.09218191936169798,
+        "max_error": 2.9802322498717615e-08
+      }
+    },
+    "measurement": {
+      "transfer_macro_brier": {
+        "selected": 0.1140733415217997,
+        "center": 0.11673692906981549,
+        "equal": 0.11639565375069623,
+        "depth3": 0.12048470319036851,
+        "native": 0.11848496563393007
+      },
+      "calls_all": 162,
+      "calls_plan": 54,
+      "better_than_center": 5,
+      "better_than_equal": 4
+    }
+  },
+  "I05": {
+    "method": "Apply the unmodified linear crossfade across a 64-pixel overlap.",
+    "condition": "Jumps across every tile entry, midline and exit, in both axes. Score labeled positions separately.",
+    "reference": "Uniform overlap, hard midline cuts, and Gaussian tile weights with standard deviation 64.",
+    "cases": {
+      "PHerc0500P2": {
+        "flat": {
+          "all_mean": 0.01788701051838062,
+          "all_p95": 0.06280592232942579,
+          "hard_cut": 0.0022342164729707284,
+          "brier": 0.1129991939757923
+        },
+        "gaussian": {
+          "all_mean": 0.004382243394502915,
+          "all_p95": 0.014360360784868593,
+          "hard_cut": 0.0023882659841492518,
+          "brier": 0.11260083242686099
+        },
+        "hard": {
+          "all_mean": 0.013714033409794664,
+          "all_p95": 0.06538701653480529,
+          "hard_cut": 0.0356424036763201,
+          "brier": 0.11252337261910537
+        },
+        "linear": {
+          "all_mean": 0.002796550848870538,
+          "all_p95": 0.00922898203134536,
+          "hard_cut": 0.0023397600452881306,
+          "brier": 0.11259796012778929
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841": {
+        "flat": {
+          "all_mean": 0.028393998728562214,
+          "all_p95": 0.12150013657907648,
+          "hard_cut": 0.002810160222907143,
+          "brier": 0.12141073600768718
+        },
+        "gaussian": {
+          "all_mean": 0.0062316257065217736,
+          "all_p95": 0.022903024362162516,
+          "hard_cut": 0.003344099085879894,
+          "brier": 0.12027816173262126
+        },
+        "hard": {
+          "all_mean": 0.023190513220065944,
+          "all_p95": 0.12208948731422416,
+          "hard_cut": 0.06378000011439629,
+          "brier": 0.12015473137329413
+        },
+        "linear": {
+          "all_mean": 0.0033542885551772392,
+          "all_p95": 0.010610145330429071,
+          "hard_cut": 0.003205042299669003,
+          "brier": 0.12026308916810109
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-A": {
+        "flat": {
+          "all_mean": 0.021011799872717854,
+          "all_p95": 0.08188737767438092,
+          "hard_cut": 0.0030322336036382094,
+          "brier": 0.09891105907181626
+        },
+        "gaussian": {
+          "all_mean": 0.005483485129374531,
+          "all_p95": 0.019753000606387024,
+          "hard_cut": 0.00322257427316084,
+          "brier": 0.09813568891299758
+        },
+        "hard": {
+          "all_mean": 0.01577002744791874,
+          "all_p95": 0.07160558700561524,
+          "hard_cut": 0.04056292150562513,
+          "brier": 0.09789874467517772
+        },
+        "linear": {
+          "all_mean": 0.0035545714878632375,
+          "all_p95": 0.012350551784038535,
+          "hard_cut": 0.003159535779559519,
+          "brier": 0.09811990829961625
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-B": {
+        "flat": {
+          "all_mean": 0.020125571334473433,
+          "all_p95": 0.0737700854738553,
+          "hard_cut": 0.0023140814188688337,
+          "brier": 0.11074841618312277
+        },
+        "gaussian": {
+          "all_mean": 0.00447928423580236,
+          "all_p95": 0.01392485130956608,
+          "hard_cut": 0.0024811822646574914,
+          "brier": 0.10997817150903187
+        },
+        "hard": {
+          "all_mean": 0.01562691339131561,
+          "all_p95": 0.06725547115008039,
+          "hard_cut": 0.04208707665869345,
+          "brier": 0.10977883619771477
+        },
+        "linear": {
+          "all_mean": 0.0026052332723338623,
+          "all_p95": 0.0083559513092041,
+          "hard_cut": 0.002419035037746653,
+          "brier": 0.10996404235522299
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0500P2-C": {
+        "flat": {
+          "all_mean": 0.019800973767814867,
+          "all_p95": 0.07106644089023273,
+          "hard_cut": 0.0025254156856438694,
+          "brier": 0.1605411559055143
+        },
+        "gaussian": {
+          "all_mean": 0.004833606525255172,
+          "all_p95": 0.01694270175729518,
+          "hard_cut": 0.002906769596065592,
+          "brier": 0.15848402618655646
+        },
+        "hard": {
+          "all_mean": 0.01652118647123441,
+          "all_p95": 0.08903243045012155,
+          "hard_cut": 0.04436700157263355,
+          "brier": 0.1577243233039546
+        },
+        "linear": {
+          "all_mean": 0.0029125058851301824,
+          "all_p95": 0.009797938168048853,
+          "hard_cut": 0.00280705125987879,
+          "brier": 0.15852068668099759
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841-A": {
+        "flat": {
+          "all_mean": 0.02563441577826274,
+          "all_p95": 0.10401999292274315,
+          "hard_cut": 0.003237987832108047,
+          "brier": 0.12104720245150671
+        },
+        "gaussian": {
+          "all_mean": 0.005878521637645308,
+          "all_p95": 0.018977928472602417,
+          "hard_cut": 0.0036496039156865036,
+          "brier": 0.12033503484525719
+        },
+        "hard": {
+          "all_mean": 0.020930900600231128,
+          "all_p95": 0.11880603184302639,
+          "hard_cut": 0.056564755068393424,
+          "brier": 0.12022866039256183
+        },
+        "linear": {
+          "all_mean": 0.003503475216954636,
+          "all_p95": 0.01129995435476303,
+          "hard_cut": 0.003538894568919204,
+          "brier": 0.12032578032759236
+        },
+        "max_error": 2.9802322498717615e-08
+      },
+      "PHerc0841-B": {
+        "flat": {
+          "all_mean": 0.02903643697522461,
+          "all_p95": 0.11365318621198331,
+          "hard_cut": 0.0032424086472625886,
+          "brier": 0.09287857609488015
+        },
+        "gaussian": {
+          "all_mean": 0.006446019917645364,
+          "all_p95": 0.02270281568027161,
+          "hard_cut": 0.0033220021080270353,
+          "brier": 0.0912400372048464
+        },
+        "hard": {
+          "all_mean": 0.02026343982369225,
+          "all_p95": 0.10053490350643796,
+          "hard_cut": 0.05429441397306315,
+          "brier": 0.0908540158623481
+        },
+        "linear": {
+          "all_mean": 0.003621745431397964,
+          "all_p95": 0.011527797579765317,
+          "hard_cut": 0.0032896700031415094,
+          "brier": 0.09118041567264713
+        },
+        "max_error": 2.9802322498717615e-08
+      }
+    },
+    "measurement": {
+      "hard": {
+        "all_mean": 0.01800243062346468,
+        "all_p95": 0.09067298968633013,
+        "hard_cut": 0.04818551036701787,
+        "brier": 0.11559466920345093
+      },
+      "flat": {
+        "all_mean": 0.023127172425062337,
+        "all_p95": 0.08981473458309966,
+        "hard_cut": 0.002770929126199917,
+        "brier": 0.11693376281290281
+      },
+      "gaussian": {
+        "all_mean": 0.00539068379239249,
+        "all_p95": 0.018509240424736204,
+        "hard_cut": 0.0030449281753752297,
+        "brier": 0.11586456468831026
+      },
+      "linear": {
+        "all_mean": 0.0031926243853896657,
+        "all_p95": 0.010453045793942036,
+        "hard_cut": 0.002965569856314687,
+        "brier": 0.11585312609028096
+      }
+    }
+  },
+  "I06": {
+    "method": "Cache two interval bounds and query all-negative, split or all-positive decisions five times.",
+    "condition": "At least two valid sources and a satisfied quorum. Classification uses per-source float32 outputs.",
+    "reference": "Direct class comparisons on the three planes. Also test a margin detector allowed equally many flags.",
+    "cases": {
+      "PHerc0500P2": [
+        {
+          "t": 0.4,
+          "splits": 77935,
+          "always_ink": 176244,
+          "always_clear": 794397,
+          "missed_by_margin": 23478,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 65059,
+          "always_ink": 141538,
+          "always_clear": 841979,
+          "missed_by_margin": 18054,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 52019,
+          "always_ink": 117201,
+          "always_clear": 879356,
+          "missed_by_margin": 19316,
+          "state_errors": 0,
+          "split_label_errors": 13860,
+          "margin_label_errors": 18651
+        },
+        {
+          "t": 0.55,
+          "splits": 42016,
+          "always_ink": 95691,
+          "always_clear": 910869,
+          "missed_by_margin": 17331,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 36511,
+          "always_ink": 75619,
+          "always_clear": 936446,
+          "missed_by_margin": 13156,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0841": [
+        {
+          "t": 0.4,
+          "splits": 114556,
+          "always_ink": 242065,
+          "always_clear": 691955,
+          "missed_by_margin": 37533,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 100358,
+          "always_ink": 195909,
+          "always_clear": 752309,
+          "missed_by_margin": 32203,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 80734,
+          "always_ink": 166941,
+          "always_clear": 800901,
+          "missed_by_margin": 26233,
+          "state_errors": 0,
+          "split_label_errors": 28847,
+          "margin_label_errors": 23651
+        },
+        {
+          "t": 0.55,
+          "splits": 65288,
+          "always_ink": 143723,
+          "always_clear": 839565,
+          "missed_by_margin": 22765,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 52280,
+          "always_ink": 121122,
+          "always_clear": 875174,
+          "missed_by_margin": 19515,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0500P2-A": [
+        {
+          "t": 0.4,
+          "splits": 67176,
+          "always_ink": 219893,
+          "always_clear": 761507,
+          "missed_by_margin": 19471,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 53468,
+          "always_ink": 192305,
+          "always_clear": 802803,
+          "missed_by_margin": 16558,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 46592,
+          "always_ink": 168475,
+          "always_clear": 833509,
+          "missed_by_margin": 13110,
+          "state_errors": 0,
+          "split_label_errors": 10284,
+          "margin_label_errors": 12379
+        },
+        {
+          "t": 0.55,
+          "splits": 42859,
+          "always_ink": 146454,
+          "always_clear": 859263,
+          "missed_by_margin": 12465,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 35891,
+          "always_ink": 128092,
+          "always_clear": 884593,
+          "missed_by_margin": 10501,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0500P2-B": [
+        {
+          "t": 0.4,
+          "splits": 73025,
+          "always_ink": 143593,
+          "always_clear": 831958,
+          "missed_by_margin": 21455,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 51160,
+          "always_ink": 122186,
+          "always_clear": 875230,
+          "missed_by_margin": 15815,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 37921,
+          "always_ink": 110471,
+          "always_clear": 900184,
+          "missed_by_margin": 12363,
+          "state_errors": 0,
+          "split_label_errors": 1469,
+          "margin_label_errors": 3027
+        },
+        {
+          "t": 0.55,
+          "splits": 30124,
+          "always_ink": 99446,
+          "always_clear": 919006,
+          "missed_by_margin": 10016,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 26683,
+          "always_ink": 87635,
+          "always_clear": 934258,
+          "missed_by_margin": 8345,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0500P2-C": [
+        {
+          "t": 0.4,
+          "splits": 96918,
+          "always_ink": 127514,
+          "always_clear": 824144,
+          "missed_by_margin": 27764,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 74296,
+          "always_ink": 90878,
+          "always_clear": 883402,
+          "missed_by_margin": 19304,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 53641,
+          "always_ink": 71042,
+          "always_clear": 923893,
+          "missed_by_margin": 15394,
+          "state_errors": 0,
+          "split_label_errors": 7389,
+          "margin_label_errors": 8363
+        },
+        {
+          "t": 0.55,
+          "splits": 38017,
+          "always_ink": 57069,
+          "always_clear": 953490,
+          "missed_by_margin": 13130,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 27517,
+          "always_ink": 44694,
+          "always_clear": 976365,
+          "missed_by_margin": 10370,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0841-A": [
+        {
+          "t": 0.4,
+          "splits": 78441,
+          "always_ink": 234799,
+          "always_clear": 735336,
+          "missed_by_margin": 24518,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 70469,
+          "always_ink": 202228,
+          "always_clear": 775879,
+          "missed_by_margin": 20286,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 62963,
+          "always_ink": 179411,
+          "always_clear": 806202,
+          "missed_by_margin": 19102,
+          "state_errors": 0,
+          "split_label_errors": 9159,
+          "margin_label_errors": 9182
+        },
+        {
+          "t": 0.55,
+          "splits": 59295,
+          "always_ink": 158887,
+          "always_clear": 830394,
+          "missed_by_margin": 17968,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 56890,
+          "always_ink": 139884,
+          "always_clear": 851802,
+          "missed_by_margin": 18842,
+          "state_errors": 0
+        }
+      ],
+      "PHerc0841-B": [
+        {
+          "t": 0.4,
+          "splits": 86191,
+          "always_ink": 297457,
+          "always_clear": 664928,
+          "missed_by_margin": 26147,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 81487,
+          "always_ink": 237631,
+          "always_clear": 729458,
+          "missed_by_margin": 23618,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 69298,
+          "always_ink": 193955,
+          "always_clear": 785323,
+          "missed_by_margin": 20421,
+          "state_errors": 0,
+          "split_label_errors": 2739,
+          "margin_label_errors": 2251
+        },
+        {
+          "t": 0.55,
+          "splits": 54614,
+          "always_ink": 161502,
+          "always_clear": 832460,
+          "missed_by_margin": 17027,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 45728,
+          "always_ink": 133882,
+          "always_clear": 868966,
+          "missed_by_margin": 15298,
+          "state_errors": 0
+        }
+      ]
+    },
+    "measurement": {
+      "queries": 35,
+      "pixels_per_query": 1048576,
+      "by_cutoff": [
+        {
+          "t": 0.4,
+          "splits": 594242,
+          "always_ink": 1441565,
+          "always_clear": 5304225,
+          "missed_by_margin": 180366,
+          "state_errors": 0
+        },
+        {
+          "t": 0.45,
+          "splits": 496297,
+          "always_ink": 1182675,
+          "always_clear": 5661060,
+          "missed_by_margin": 145838,
+          "state_errors": 0
+        },
+        {
+          "t": 0.5,
+          "splits": 403168,
+          "always_ink": 1007496,
+          "always_clear": 5929368,
+          "missed_by_margin": 125939,
+          "state_errors": 0,
+          "split_label_errors": 73747,
+          "margin_label_errors": 77504
+        },
+        {
+          "t": 0.55,
+          "splits": 332213,
+          "always_ink": 862772,
+          "always_clear": 6145047,
+          "missed_by_margin": 110702,
+          "state_errors": 0
+        },
+        {
+          "t": 0.6,
+          "splits": 281500,
+          "always_ink": 730928,
+          "always_clear": 6327604,
+          "missed_by_margin": 96027,
+          "state_errors": 0
+        }
+      ]
+    }
+  },
+  "I07": {
+    "method": "Propagate the count of valid native pixels at each reduction.",
+    "condition": "Five SubIFDs for each 1021 by 1019 slice masked to its annotation footprint.",
+    "reference": "Direct native-pixel mean to tolerance 1e-7. Control gives equal mass to finite child averages.",
+    "cases": {
+      "PHerc0500P2": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 62803,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 15514,
+          "naive_errors": 515,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 3824,
+          "naive_errors": 459,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 901,
+          "naive_errors": 246,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 199,
+          "naive_errors": 126,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0841": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 60195,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 14921,
+          "naive_errors": 386,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 3703,
+          "naive_errors": 378,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 882,
+          "naive_errors": 216,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 199,
+          "naive_errors": 112,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0500P2-A": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 78148,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 19442,
+          "naive_errors": 503,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 4810,
+          "naive_errors": 396,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 1160,
+          "naive_errors": 212,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 273,
+          "naive_errors": 110,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0500P2-B": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 194383,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 48571,
+          "naive_errors": 364,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 12120,
+          "naive_errors": 258,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 2986,
+          "naive_errors": 148,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 726,
+          "naive_errors": 78,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0500P2-C": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 218860,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 54711,
+          "naive_errors": 350,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 13666,
+          "naive_errors": 247,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 3378,
+          "naive_errors": 134,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 830,
+          "naive_errors": 67,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0841-A": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 162988,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 40714,
+          "naive_errors": 333,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 10148,
+          "naive_errors": 267,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 2494,
+          "naive_errors": 151,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 605,
+          "naive_errors": 79,
+          "export_errors": 0
+        }
+      ],
+      "PHerc0841-B": [
+        {
+          "level": 1,
+          "cells": 260610,
+          "empty": 216514,
+          "naive_errors": 0,
+          "export_errors": 0
+        },
+        {
+          "level": 2,
+          "cells": 65280,
+          "empty": 54130,
+          "naive_errors": 255,
+          "export_errors": 0
+        },
+        {
+          "level": 3,
+          "cells": 16384,
+          "empty": 13538,
+          "naive_errors": 187,
+          "export_errors": 0
+        },
+        {
+          "level": 4,
+          "cells": 4096,
+          "empty": 3350,
+          "naive_errors": 109,
+          "export_errors": 0
+        },
+        {
+          "level": 5,
+          "cells": 1024,
+          "empty": 822,
+          "naive_errors": 58,
+          "export_errors": 0
+        }
+      ]
+    },
+    "measurement": {
+      "cells": 2431758,
+      "empty": 1322508,
+      "naive_errors": 6744,
+      "export_errors": 0
+    }
+  },
+  "I08": {
+    "method": "Rank disjoint windows by class changes when migrating from the three-source mean to start 5.",
+    "condition": "Up to eight 128-pixel squares on each 8 by 8 grid. Rank before opening ink labels.",
+    "reference": "Mean spread, fused and native margin, coverage, uniform expectation. Supplemental controls are mean absolute change and the frozen risk table. Report losses and rescues separately.",
+    "cases": {
+      "PHerc0500P2": {
+        "orders_sha256": "1513ca44af48d7f6b5cb0c6083dadd02fe4838d0060283b4db8a0d015445b748",
+        "total": {
+          "support": 791774,
+          "changes": 23189,
+          "errors": 76313,
+          "regressions": 9784,
+          "rescues": 8996
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 305,
+          "errors": 2587,
+          "regressions": 155,
+          "rescues": 150
+        },
+        "spread": {
+          "windows": 8,
+          "support": 101281,
+          "changes": 15699,
+          "errors": 19677,
+          "regressions": 7254,
+          "rescues": 4534
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 129218,
+          "changes": 12769,
+          "errors": 32032,
+          "regressions": 6840,
+          "rescues": 5924
+        },
+        "delta": {
+          "windows": 8,
+          "support": 101281,
+          "changes": 15466,
+          "errors": 25437,
+          "regressions": 6979,
+          "rescues": 4576
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 129218,
+          "changes": 12099,
+          "errors": 37225,
+          "regressions": 6628,
+          "rescues": 5466
+        },
+        "margin": {
+          "windows": 8,
+          "support": 109644,
+          "changes": 12302,
+          "errors": 13130,
+          "regressions": 6677,
+          "rescues": 2388
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 130915,
+          "changes": 10470,
+          "errors": 20434,
+          "regressions": 7115,
+          "rescues": 3355
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 114329,
+          "changes": 11463,
+          "errors": 24409,
+          "regressions": 6748,
+          "rescues": 4692
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 130915,
+          "changes": 11068,
+          "errors": 22567,
+          "regressions": 7751,
+          "rescues": 3317
+        },
+        "change": {
+          "windows": 8,
+          "support": 101281,
+          "changes": 16853,
+          "errors": 23775,
+          "regressions": 8018,
+          "rescues": 4924
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 117665,
+          "changes": 14379,
+          "errors": 33298,
+          "regressions": 8107,
+          "rescues": 5598
+        },
+        "risk": {
+          "windows": 8,
+          "support": 129061,
+          "changes": 5799,
+          "errors": 27485,
+          "regressions": 2081,
+          "rescues": 3713
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 129061,
+          "changes": 5799,
+          "errors": 27485,
+          "regressions": 2081,
+          "rescues": 3713
+        }
+      },
+      "PHerc0841": {
+        "orders_sha256": "c8c440db6627a6804e023a823536a26420690e382862ce9be606b8cd650c1368",
+        "total": {
+          "support": 801675,
+          "changes": 38230,
+          "errors": 88009,
+          "regressions": 8096,
+          "rescues": 17772
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 2343,
+          "errors": 12402,
+          "regressions": 1120,
+          "rescues": 1223
+        },
+        "spread": {
+          "windows": 8,
+          "support": 87670,
+          "changes": 20195,
+          "errors": 29228,
+          "regressions": 754,
+          "rescues": 10188
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 128659,
+          "changes": 13876,
+          "errors": 36297,
+          "regressions": 2901,
+          "rescues": 10553
+        },
+        "delta": {
+          "windows": 8,
+          "support": 87670,
+          "changes": 21407,
+          "errors": 29158,
+          "regressions": 1802,
+          "rescues": 10352
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 128659,
+          "changes": 14159,
+          "errors": 37082,
+          "regressions": 2723,
+          "rescues": 11014
+        },
+        "margin": {
+          "windows": 8,
+          "support": 93956,
+          "changes": 14907,
+          "errors": 20465,
+          "regressions": 2401,
+          "rescues": 3910
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 131012,
+          "changes": 10445,
+          "errors": 21793,
+          "regressions": 3881,
+          "rescues": 6564
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 71743,
+          "changes": 8927,
+          "errors": 12929,
+          "regressions": 1699,
+          "rescues": 3074
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 131012,
+          "changes": 10624,
+          "errors": 21480,
+          "regressions": 3804,
+          "rescues": 6820
+        },
+        "change": {
+          "windows": 8,
+          "support": 87670,
+          "changes": 21575,
+          "errors": 34411,
+          "regressions": 1230,
+          "rescues": 11092
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 119132,
+          "changes": 16401,
+          "errors": 34531,
+          "regressions": 3816,
+          "rescues": 11659
+        },
+        "risk": {
+          "windows": 8,
+          "support": 103908,
+          "changes": 15869,
+          "errors": 28632,
+          "regressions": 2398,
+          "rescues": 7608
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 125418,
+          "changes": 10462,
+          "errors": 28734,
+          "regressions": 2792,
+          "rescues": 7401
+        }
+      },
+      "PHerc0500P2-A": {
+        "orders_sha256": "1985fff6bde841a6632f4f204ed6156194824bb8c277b9c84d88567b61e7998c",
+        "total": {
+          "support": 730980,
+          "changes": 21528,
+          "errors": 54288,
+          "regressions": 3642,
+          "rescues": 6461
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 2211,
+          "errors": 10819,
+          "regressions": 273,
+          "rescues": 1938
+        },
+        "spread": {
+          "windows": 8,
+          "support": 42466,
+          "changes": 10144,
+          "errors": 5771,
+          "regressions": 283,
+          "rescues": 1219
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 130865,
+          "changes": 3787,
+          "errors": 19205,
+          "regressions": 1419,
+          "rescues": 2368
+        },
+        "delta": {
+          "windows": 8,
+          "support": 42466,
+          "changes": 10144,
+          "errors": 5771,
+          "regressions": 283,
+          "rescues": 1219
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 130978,
+          "changes": 4343,
+          "errors": 20336,
+          "regressions": 1438,
+          "rescues": 2905
+        },
+        "margin": {
+          "windows": 8,
+          "support": 65536,
+          "changes": 9712,
+          "errors": 10980,
+          "regressions": 880,
+          "rescues": 1892
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 130876,
+          "changes": 3945,
+          "errors": 18166,
+          "regressions": 1541,
+          "rescues": 2404
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 65359,
+          "changes": 8746,
+          "errors": 9743,
+          "regressions": 329,
+          "rescues": 1477
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 130895,
+          "changes": 3441,
+          "errors": 18397,
+          "regressions": 1027,
+          "rescues": 2414
+        },
+        "change": {
+          "windows": 8,
+          "support": 49152,
+          "changes": 12194,
+          "errors": 10893,
+          "regressions": 1203,
+          "rescues": 1828
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 130959,
+          "changes": 5758,
+          "errors": 23987,
+          "regressions": 2066,
+          "rescues": 3692
+        },
+        "risk": {
+          "windows": 8,
+          "support": 98304,
+          "changes": 7937,
+          "errors": 15582,
+          "regressions": 856,
+          "rescues": 2342
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 3479,
+          "errors": 18406,
+          "regressions": 933,
+          "rescues": 2546
+        }
+      },
+      "PHerc0500P2-B": {
+        "orders_sha256": "4187d957185e4316b81009372aa2639b4ab4cc44930417fa94494ac111abb4a1",
+        "total": {
+          "support": 263583,
+          "changes": 16980,
+          "errors": 25047,
+          "regressions": 249,
+          "rescues": 953
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 130703,
+          "changes": 744,
+          "errors": 21692,
+          "regressions": 249,
+          "rescues": 495
+        },
+        "spread": {
+          "windows": 8,
+          "support": 31654,
+          "changes": 9479,
+          "errors": 7761,
+          "regressions": 1,
+          "rescues": 492
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 125231,
+          "changes": 1120,
+          "errors": 14940,
+          "regressions": 173,
+          "rescues": 947
+        },
+        "delta": {
+          "windows": 8,
+          "support": 31654,
+          "changes": 9479,
+          "errors": 7761,
+          "regressions": 1,
+          "rescues": 492
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 118725,
+          "changes": 1115,
+          "errors": 12080,
+          "regressions": 173,
+          "rescues": 942
+        },
+        "margin": {
+          "windows": 8,
+          "support": 42692,
+          "changes": 8960,
+          "errors": 10375,
+          "regressions": 1,
+          "rescues": 492
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 129589,
+          "changes": 1037,
+          "errors": 21272,
+          "regressions": 249,
+          "rescues": 788
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 31654,
+          "changes": 9729,
+          "errors": 7761,
+          "regressions": 1,
+          "rescues": 492
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 129589,
+          "changes": 1202,
+          "errors": 22150,
+          "regressions": 249,
+          "rescues": 953
+        },
+        "change": {
+          "windows": 8,
+          "support": 15428,
+          "changes": 11665,
+          "errors": 458,
+          "regressions": 0,
+          "rescues": 458
+        },
+        "change_supported": {
+          "windows": 7,
+          "support": 113205,
+          "changes": 1202,
+          "errors": 22150,
+          "regressions": 249,
+          "rescues": 953
+        },
+        "risk": {
+          "windows": 8,
+          "support": 16384,
+          "changes": 9375,
+          "errors": 1131,
+          "regressions": 49,
+          "rescues": 84
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 125962,
+          "changes": 1202,
+          "errors": 22150,
+          "regressions": 249,
+          "rescues": 953
+        }
+      },
+      "PHerc0500P2-C": {
+        "orders_sha256": "4f5396a6523a20d2e06dbaff960cee0ad3205d7c6d31eb1d4e26475a2db2eb5b",
+        "total": {
+          "support": 166481,
+          "changes": 23926,
+          "errors": 31574,
+          "regressions": 4416,
+          "rescues": 3572
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 119274,
+          "changes": 7148,
+          "errors": 25585,
+          "regressions": 3685,
+          "rescues": 3348
+        },
+        "spread": {
+          "windows": 8,
+          "support": 37445,
+          "changes": 11551,
+          "errors": 14558,
+          "regressions": 1302,
+          "rescues": 2577
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 106655,
+          "changes": 8521,
+          "errors": 29396,
+          "regressions": 4313,
+          "rescues": 3451
+        },
+        "delta": {
+          "windows": 8,
+          "support": 32657,
+          "changes": 13682,
+          "errors": 14558,
+          "regressions": 1302,
+          "rescues": 2577
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 106655,
+          "changes": 8521,
+          "errors": 29396,
+          "regressions": 4313,
+          "rescues": 3451
+        },
+        "margin": {
+          "windows": 8,
+          "support": 59156,
+          "changes": 12590,
+          "errors": 17302,
+          "regressions": 2430,
+          "rescues": 3052
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 119274,
+          "changes": 7148,
+          "errors": 25585,
+          "regressions": 3685,
+          "rescues": 3348
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 42774,
+          "changes": 9905,
+          "errors": 8281,
+          "regressions": 1774,
+          "rescues": 647
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 119274,
+          "changes": 7148,
+          "errors": 25585,
+          "regressions": 3685,
+          "rescues": 3348
+        },
+        "change": {
+          "windows": 8,
+          "support": 57569,
+          "changes": 15319,
+          "errors": 18153,
+          "regressions": 2650,
+          "rescues": 2698
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 106655,
+          "changes": 8521,
+          "errors": 29396,
+          "regressions": 4313,
+          "rescues": 3451
+        },
+        "risk": {
+          "windows": 8,
+          "support": 66721,
+          "changes": 6831,
+          "errors": 17390,
+          "regressions": 1745,
+          "rescues": 1044
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 115871,
+          "changes": 7896,
+          "errors": 28345,
+          "regressions": 3746,
+          "rescues": 3469
+        }
+      },
+      "PHerc0841-A": {
+        "orders_sha256": "21f47e0159ca30d6c092de53d811ad81b5bfcb18544bfbc0ee8f051fb1f14bee",
+        "total": {
+          "support": 389372,
+          "changes": 23755,
+          "errors": 49211,
+          "regressions": 4267,
+          "rescues": 5374
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 5082,
+          "errors": 28164,
+          "regressions": 2059,
+          "rescues": 3023
+        },
+        "spread": {
+          "windows": 8,
+          "support": 59833,
+          "changes": 9697,
+          "errors": 11727,
+          "regressions": 695,
+          "rescues": 2323
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 125369,
+          "changes": 6462,
+          "errors": 27620,
+          "regressions": 1479,
+          "rescues": 3889
+        },
+        "delta": {
+          "windows": 8,
+          "support": 59833,
+          "changes": 10061,
+          "errors": 16457,
+          "regressions": 789,
+          "rescues": 2593
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 125369,
+          "changes": 6786,
+          "errors": 27946,
+          "regressions": 1866,
+          "rescues": 3826
+        },
+        "margin": {
+          "windows": 8,
+          "support": 27065,
+          "changes": 7815,
+          "errors": 4276,
+          "regressions": 1156,
+          "rescues": 854
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 5953,
+          "errors": 29453,
+          "regressions": 2592,
+          "rescues": 3361
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 16384,
+          "changes": 7666,
+          "errors": 261,
+          "regressions": 1050,
+          "rescues": 0
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 131072,
+          "changes": 5953,
+          "errors": 29453,
+          "regressions": 2592,
+          "rescues": 3361
+        },
+        "change": {
+          "windows": 8,
+          "support": 50801,
+          "changes": 11000,
+          "errors": 13056,
+          "regressions": 1237,
+          "rescues": 2289
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 115208,
+          "changes": 7823,
+          "errors": 22528,
+          "regressions": 2905,
+          "rescues": 3824
+        },
+        "risk": {
+          "windows": 8,
+          "support": 67185,
+          "changes": 8494,
+          "errors": 19753,
+          "regressions": 738,
+          "rescues": 3017
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 125369,
+          "changes": 7252,
+          "errors": 33944,
+          "regressions": 1812,
+          "rescues": 4346
+        }
+      },
+      "PHerc0841-B": {
+        "orders_sha256": "c40a32756677774cf585803000cf1d232d052e48555975c24ed5c3aec6527dcc",
+        "total": {
+          "support": 175381,
+          "changes": 30263,
+          "errors": 14155,
+          "regressions": 1639,
+          "rescues": 1073
+        },
+        "coverage": {
+          "windows": 8,
+          "support": 125491,
+          "changes": 2283,
+          "errors": 12322,
+          "regressions": 1178,
+          "rescues": 1017
+        },
+        "spread": {
+          "windows": 8,
+          "support": 0,
+          "changes": 11609,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "spread_supported": {
+          "windows": 8,
+          "support": 112651,
+          "changes": 2480,
+          "errors": 11350,
+          "regressions": 1341,
+          "rescues": 1051
+        },
+        "delta": {
+          "windows": 8,
+          "support": 0,
+          "changes": 10172,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "delta_supported": {
+          "windows": 8,
+          "support": 112651,
+          "changes": 2480,
+          "errors": 11350,
+          "regressions": 1341,
+          "rescues": 1051
+        },
+        "margin": {
+          "windows": 8,
+          "support": 0,
+          "changes": 9296,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "margin_supported": {
+          "windows": 8,
+          "support": 125491,
+          "changes": 2283,
+          "errors": 12322,
+          "regressions": 1178,
+          "rescues": 1017
+        },
+        "native_margin": {
+          "windows": 8,
+          "support": 115,
+          "changes": 7334,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "native_margin_supported": {
+          "windows": 8,
+          "support": 125491,
+          "changes": 2283,
+          "errors": 12322,
+          "regressions": 1178,
+          "rescues": 1017
+        },
+        "change": {
+          "windows": 8,
+          "support": 0,
+          "changes": 13111,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "change_supported": {
+          "windows": 8,
+          "support": 112651,
+          "changes": 2480,
+          "errors": 11350,
+          "regressions": 1341,
+          "rescues": 1051
+        },
+        "risk": {
+          "windows": 8,
+          "support": 115,
+          "changes": 9209,
+          "errors": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "risk_supported": {
+          "windows": 8,
+          "support": 108614,
+          "changes": 2462,
+          "errors": 11817,
+          "regressions": 1302,
+          "rescues": 1072
+        }
+      }
+    },
+    "measurement": {
+      "all": {
+        "total": {
+          "support": 3319246,
+          "changes": 177871,
+          "errors": 338597,
+          "regressions": 32093,
+          "rescues": 44201
+        },
+        "coverage": {
+          "windows": 56,
+          "support": 899756,
+          "changes": 20116,
+          "errors": 113571,
+          "regressions": 8719,
+          "rescues": 11194
+        },
+        "spread": {
+          "windows": 56,
+          "support": 360349,
+          "changes": 88374,
+          "errors": 88722,
+          "regressions": 10289,
+          "rescues": 21333
+        },
+        "spread_supported": {
+          "windows": 56,
+          "support": 858648,
+          "changes": 49015,
+          "errors": 170840,
+          "regressions": 18466,
+          "rescues": 28183
+        },
+        "margin": {
+          "windows": 56,
+          "support": 398049,
+          "changes": 75582,
+          "errors": 76528,
+          "regressions": 13545,
+          "rescues": 12588
+        },
+        "margin_supported": {
+          "windows": 56,
+          "support": 898229,
+          "changes": 41281,
+          "errors": 149025,
+          "regressions": 20241,
+          "rescues": 20837
+        },
+        "native_margin": {
+          "windows": 56,
+          "support": 342358,
+          "changes": 63770,
+          "errors": 63384,
+          "regressions": 11601,
+          "rescues": 10382
+        },
+        "native_margin_supported": {
+          "windows": 56,
+          "support": 898248,
+          "changes": 41719,
+          "errors": 151954,
+          "regressions": 20286,
+          "rescues": 21230
+        },
+        "change": {
+          "windows": 56,
+          "support": 361901,
+          "changes": 101717,
+          "errors": 100746,
+          "regressions": 14338,
+          "rescues": 23289
+        },
+        "change_supported": {
+          "windows": 55,
+          "support": 815475,
+          "changes": 56564,
+          "errors": 177240,
+          "regressions": 22797,
+          "rescues": 30228
+        },
+        "delta": {
+          "windows": 56,
+          "support": 355561,
+          "changes": 90411,
+          "errors": 99142,
+          "regressions": 11156,
+          "rescues": 21809
+        },
+        "delta_supported": {
+          "windows": 56,
+          "support": 852255,
+          "changes": 49503,
+          "errors": 175415,
+          "regressions": 18482,
+          "rescues": 28655
+        },
+        "risk": {
+          "windows": 56,
+          "support": 481678,
+          "changes": 63514,
+          "errors": 109973,
+          "regressions": 7867,
+          "rescues": 17808
+        },
+        "risk_supported": {
+          "windows": 56,
+          "support": 861367,
+          "changes": 38552,
+          "errors": 170881,
+          "regressions": 12915,
+          "rescues": 23500
+        },
+        "uniform_expected": {
+          "support": 414905.75,
+          "changes": 22233.875,
+          "errors": 42324.625,
+          "regressions": 4011.625,
+          "rescues": 5525.125
+        }
+      },
+      "transfer": {
+        "total": {
+          "support": 2527472,
+          "changes": 154682,
+          "errors": 262284,
+          "regressions": 22309,
+          "rescues": 35205
+        },
+        "coverage": {
+          "windows": 48,
+          "support": 768684,
+          "changes": 19811,
+          "errors": 110984,
+          "regressions": 8564,
+          "rescues": 11044
+        },
+        "spread": {
+          "windows": 48,
+          "support": 259068,
+          "changes": 72675,
+          "errors": 69045,
+          "regressions": 3035,
+          "rescues": 16799
+        },
+        "spread_supported": {
+          "windows": 48,
+          "support": 729430,
+          "changes": 36246,
+          "errors": 138808,
+          "regressions": 11626,
+          "rescues": 22259
+        },
+        "margin": {
+          "windows": 48,
+          "support": 288405,
+          "changes": 63280,
+          "errors": 63398,
+          "regressions": 6868,
+          "rescues": 10200
+        },
+        "margin_supported": {
+          "windows": 48,
+          "support": 767314,
+          "changes": 30811,
+          "errors": 128591,
+          "regressions": 13126,
+          "rescues": 17482
+        },
+        "native_margin": {
+          "windows": 48,
+          "support": 228029,
+          "changes": 52307,
+          "errors": 38975,
+          "regressions": 4853,
+          "rescues": 5690
+        },
+        "native_margin_supported": {
+          "windows": 48,
+          "support": 767333,
+          "changes": 30651,
+          "errors": 129387,
+          "regressions": 12535,
+          "rescues": 17913
+        },
+        "change": {
+          "windows": 48,
+          "support": 260620,
+          "changes": 84864,
+          "errors": 76971,
+          "regressions": 6320,
+          "rescues": 18365
+        },
+        "change_supported": {
+          "windows": 47,
+          "support": 697810,
+          "changes": 42185,
+          "errors": 143942,
+          "regressions": 14690,
+          "rescues": 24630
+        },
+        "delta": {
+          "windows": 48,
+          "support": 254280,
+          "changes": 74945,
+          "errors": 73705,
+          "regressions": 4177,
+          "rescues": 17233
+        },
+        "delta_supported": {
+          "windows": 48,
+          "support": 723037,
+          "changes": 37404,
+          "errors": 138190,
+          "regressions": 11854,
+          "rescues": 23189
+        },
+        "risk": {
+          "windows": 48,
+          "support": 352617,
+          "changes": 57715,
+          "errors": 82488,
+          "regressions": 5786,
+          "rescues": 14095
+        },
+        "risk_supported": {
+          "windows": 48,
+          "support": 732306,
+          "changes": 32753,
+          "errors": 143396,
+          "regressions": 10834,
+          "rescues": 19787
+        },
+        "uniform_expected": {
+          "support": 315934.0,
+          "changes": 19335.25,
+          "errors": 32785.5,
+          "regressions": 2788.625,
+          "rescues": 4400.625
+        }
+      },
+      "additional": {
+        "total": {
+          "support": 1725797,
+          "changes": 116452,
+          "errors": 174275,
+          "regressions": 14213,
+          "rescues": 17433
+        },
+        "coverage": {
+          "windows": 40,
+          "support": 637612,
+          "changes": 17468,
+          "errors": 98582,
+          "regressions": 7444,
+          "rescues": 9821
+        },
+        "spread": {
+          "windows": 40,
+          "support": 171398,
+          "changes": 52480,
+          "errors": 39817,
+          "regressions": 2281,
+          "rescues": 6611
+        },
+        "spread_supported": {
+          "windows": 40,
+          "support": 600771,
+          "changes": 22370,
+          "errors": 102511,
+          "regressions": 8725,
+          "rescues": 11706
+        },
+        "margin": {
+          "windows": 40,
+          "support": 194449,
+          "changes": 48373,
+          "errors": 42933,
+          "regressions": 4467,
+          "rescues": 6290
+        },
+        "margin_supported": {
+          "windows": 40,
+          "support": 636302,
+          "changes": 20366,
+          "errors": 106798,
+          "regressions": 9245,
+          "rescues": 10918
+        },
+        "native_margin": {
+          "windows": 40,
+          "support": 156286,
+          "changes": 43380,
+          "errors": 26046,
+          "regressions": 3154,
+          "rescues": 2616
+        },
+        "native_margin_supported": {
+          "windows": 40,
+          "support": 636321,
+          "changes": 20027,
+          "errors": 107907,
+          "regressions": 8731,
+          "rescues": 11093
+        },
+        "change": {
+          "windows": 40,
+          "support": 172950,
+          "changes": 63289,
+          "errors": 42560,
+          "regressions": 5090,
+          "rescues": 7273
+        },
+        "change_supported": {
+          "windows": 39,
+          "support": 578678,
+          "changes": 25784,
+          "errors": 109411,
+          "regressions": 10874,
+          "rescues": 12971
+        },
+        "delta": {
+          "windows": 40,
+          "support": 166610,
+          "changes": 53538,
+          "errors": 44547,
+          "regressions": 2375,
+          "rescues": 6881
+        },
+        "delta_supported": {
+          "windows": 40,
+          "support": 594378,
+          "changes": 23245,
+          "errors": 101108,
+          "regressions": 9131,
+          "rescues": 12175
+        },
+        "risk": {
+          "windows": 40,
+          "support": 248709,
+          "changes": 41846,
+          "errors": 53856,
+          "regressions": 3388,
+          "rescues": 6487
+        },
+        "risk_supported": {
+          "windows": 40,
+          "support": 606888,
+          "changes": 22291,
+          "errors": 114662,
+          "regressions": 8042,
+          "rescues": 12386
+        },
+        "uniform_expected": {
+          "support": 215724.625,
+          "changes": 14556.5,
+          "errors": 21784.375,
+          "regressions": 1776.625,
+          "rescues": 2179.125
+        }
+      }
+    }
+  },
+  "I09": {
+    "method": "Reconcile components across adjacent strips before filtering area.",
+    "condition": "Eight neighbors, 32, 65, 128 and 256 rows, minimum areas 1 and 128.",
+    "reference": "Whole-plane SciPy labels compared to both independent strips and the joined result.",
+    "cases": {
+      "PHerc0500P2": [
+        {
+          "rows": 32,
+          "before_fragments": 89,
+          "after_components": 35,
+          "before_filtered_pixel_errors": 208,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 60,
+          "after_components": 35,
+          "before_filtered_pixel_errors": 103,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 45,
+          "after_components": 35,
+          "before_filtered_pixel_errors": 0,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 40,
+          "after_components": 35,
+          "before_filtered_pixel_errors": 0,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0841": [
+        {
+          "rows": 32,
+          "before_fragments": 142,
+          "after_components": 53,
+          "before_filtered_pixel_errors": 722,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 90,
+          "after_components": 53,
+          "before_filtered_pixel_errors": 7,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 72,
+          "after_components": 53,
+          "before_filtered_pixel_errors": 141,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 62,
+          "after_components": 53,
+          "before_filtered_pixel_errors": 1,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0500P2-A": [
+        {
+          "rows": 32,
+          "before_fragments": 87,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 336,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 46,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 2,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 36,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 127,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 27,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 17,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0500P2-B": [
+        {
+          "rows": 32,
+          "before_fragments": 64,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 492,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 39,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 22,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 30,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 231,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 24,
+          "after_components": 17,
+          "before_filtered_pixel_errors": 231,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0500P2-C": [
+        {
+          "rows": 32,
+          "before_fragments": 77,
+          "after_components": 29,
+          "before_filtered_pixel_errors": 617,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 54,
+          "after_components": 29,
+          "before_filtered_pixel_errors": 107,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 40,
+          "after_components": 29,
+          "before_filtered_pixel_errors": 142,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 35,
+          "after_components": 29,
+          "before_filtered_pixel_errors": 26,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0841-A": [
+        {
+          "rows": 32,
+          "before_fragments": 87,
+          "after_components": 20,
+          "before_filtered_pixel_errors": 173,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 51,
+          "after_components": 20,
+          "before_filtered_pixel_errors": 15,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 34,
+          "after_components": 20,
+          "before_filtered_pixel_errors": 0,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 27,
+          "after_components": 20,
+          "before_filtered_pixel_errors": 0,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ],
+      "PHerc0841-B": [
+        {
+          "rows": 32,
+          "before_fragments": 138,
+          "after_components": 61,
+          "before_filtered_pixel_errors": 228,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 65,
+          "before_fragments": 102,
+          "after_components": 61,
+          "before_filtered_pixel_errors": 148,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 128,
+          "before_fragments": 81,
+          "after_components": 61,
+          "before_filtered_pixel_errors": 33,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        },
+        {
+          "rows": 256,
+          "before_fragments": 71,
+          "after_components": 61,
+          "before_filtered_pixel_errors": 10,
+          "after_filtered_pixel_errors": 0,
+          "after_id_errors": 0
+        }
+      ]
+    },
+    "measurement": [
+      {
+        "rows": 32,
+        "before_fragments": 684,
+        "after_components": 232,
+        "before_filtered_pixel_errors": 2776,
+        "after_filtered_pixel_errors": 0,
+        "after_id_errors": 0
+      },
+      {
+        "rows": 65,
+        "before_fragments": 442,
+        "after_components": 232,
+        "before_filtered_pixel_errors": 404,
+        "after_filtered_pixel_errors": 0,
+        "after_id_errors": 0
+      },
+      {
+        "rows": 128,
+        "before_fragments": 338,
+        "after_components": 232,
+        "before_filtered_pixel_errors": 674,
+        "after_filtered_pixel_errors": 0,
+        "after_id_errors": 0
+      },
+      {
+        "rows": 256,
+        "before_fragments": 286,
+        "after_components": 232,
+        "before_filtered_pixel_errors": 285,
+        "after_filtered_pixel_errors": 0,
+        "after_id_errors": 0
+      }
+    ]
+  },
+  "I10": {
+    "method": "Export selectable SVG paths along exact raster edges.",
+    "condition": "Render the full overlay and each object's alpha separately at native resolution in librsvg.",
+    "reference": "Native integer labels and direct placement of OpenCV contour vertices.",
+    "cases": {
+      "PHerc0500P2": {
+        "n": 1048576,
+        "foreground": 132921,
+        "objects": 35,
+        "before_wrong_alpha": 2611,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 36082
+      },
+      "PHerc0841": {
+        "n": 1048576,
+        "foreground": 199338,
+        "objects": 53,
+        "before_wrong_alpha": 3709,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 56144
+      },
+      "PHerc0500P2-A": {
+        "n": 1048576,
+        "foreground": 190045,
+        "objects": 17,
+        "before_wrong_alpha": 3056,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 40666
+      },
+      "PHerc0500P2-B": {
+        "n": 1048576,
+        "foreground": 127132,
+        "objects": 17,
+        "before_wrong_alpha": 2132,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 31320
+      },
+      "PHerc0500P2-C": {
+        "n": 1048576,
+        "foreground": 90334,
+        "objects": 29,
+        "before_wrong_alpha": 2091,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 31160
+      },
+      "PHerc0841-A": {
+        "n": 1048576,
+        "foreground": 205838,
+        "objects": 20,
+        "before_wrong_alpha": 3291,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 43331
+      },
+      "PHerc0841-B": {
+        "n": 1048576,
+        "foreground": 225969,
+        "objects": 61,
+        "before_wrong_alpha": 4239,
+        "after_wrong_alpha": 0,
+        "per_object_errors": 0,
+        "svg_bytes": 59340
+      }
+    },
+    "measurement": {
+      "n": 7340032,
+      "foreground": 1171577,
+      "objects": 232,
+      "before_wrong_alpha": 21129,
+      "after_wrong_alpha": 0,
+      "per_object_errors": 0,
+      "svg_bytes": 298043
+    }
+  }
+}

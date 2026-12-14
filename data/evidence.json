@@ -1,0 +1,578 @@
+{
+  "crops": {
+    "PHerc0009B": {
+      "D01": {
+        "below_density_after": 0,
+        "below_density_before": 51,
+        "eligible": 828,
+        "exact_selected": 463,
+        "rectangle_selected": 514
+      },
+      "D02": {
+        "direct": 116,
+        "kept": 617,
+        "trainable": 757,
+        "within_16_after": 0,
+        "within_16_before": 140
+      },
+      "D03": {
+        "budget": 12,
+        "selected_yxhw": [
+          [
+            832,
+            352,
+            128,
+            128
+          ],
+          [
+            864,
+            736,
+            128,
+            128
+          ],
+          [
+            256,
+            128,
+            128,
+            128
+          ],
+          [
+            384,
+            256,
+            128,
+            128
+          ],
+          [
+            352,
+            896,
+            128,
+            128
+          ],
+          [
+            224,
+            608,
+            128,
+            128
+          ],
+          [
+            384,
+            480,
+            128,
+            128
+          ],
+          [
+            416,
+            672,
+            128,
+            128
+          ],
+          [
+            896,
+            576,
+            128,
+            128
+          ],
+          [
+            224,
+            864,
+            128,
+            128
+          ],
+          [
+            256,
+            480,
+            128,
+            128
+          ],
+          [
+            576,
+            32,
+            128,
+            128
+          ]
+        ],
+        "sensitivity": [
+          {
+            "budget": 1,
+            "unique_after": 13503,
+            "unique_before": 13503,
+            "used": 1
+          },
+          {
+            "budget": 4,
+            "unique_after": 50432,
+            "unique_before": 40036,
+            "used": 4
+          },
+          {
+            "budget": 8,
+            "unique_after": 92190,
+            "unique_before": 45569,
+            "used": 8
+          },
+          {
+            "budget": 12,
+            "unique_after": 128970,
+            "unique_before": 61575,
+            "used": 12
+          },
+          {
+            "budget": 16,
+            "unique_after": 160064,
+            "unique_before": 76922,
+            "used": 16
+          },
+          {
+            "budget": 24,
+            "unique_after": 196673,
+            "unique_before": 96484,
+            "used": 24
+          },
+          {
+            "budget": 32,
+            "unique_after": 210546,
+            "unique_before": 103117,
+            "used": 32
+          }
+        ],
+        "unique_after": 128970,
+        "unique_before": 61575
+      },
+      "D04": {
+        "budget": 6,
+        "regions": 6,
+        "regions_after": 6,
+        "regions_before": 3,
+        "windows_used": 6
+      },
+      "D05": {
+        "controls": 200,
+        "mean_distance_after": 24.22640109614113,
+        "mean_distance_before": 47.34746552607724,
+        "pairs": 12
+      },
+      "D06": {
+        "fraction_after": 0.5024462090163936,
+        "fraction_before": 0.6410617828369141,
+        "fraction_reference": 0.5024462090163935,
+        "ink_visits": 672202,
+        "max_visits": 10,
+        "supervised_visits": 1048576,
+        "unique_ink": 156924,
+        "unique_supervised": 312320
+      },
+      "D07": {
+        "disagreements": 0,
+        "elements_after": 18874368,
+        "elements_before": 100663296,
+        "output_values": 4718592
+      },
+      "D08": {
+        "block_side": 128,
+        "blocks_after": 67,
+        "blocks_before": 128,
+        "capacity": 8,
+        "examples": 64
+      },
+      "D09": {
+        "bytes_after": 10067968,
+        "bytes_before": 26214400,
+        "checked": 64,
+        "sampled_pixels": 312320
+      },
+      "D10": {
+        "edit_yx": [
+          896,
+          768
+        ],
+        "rejected_stale_edit": true,
+        "stale_after": 0,
+        "stale_before": 9,
+        "views": 10
+      }
+    },
+    "PHerc0500P2": {
+      "D01": {
+        "below_density_after": 0,
+        "below_density_before": 24,
+        "eligible": 613,
+        "exact_selected": 282,
+        "rectangle_selected": 306
+      },
+      "D02": {
+        "direct": 0,
+        "kept": 0,
+        "trainable": 0,
+        "within_16_after": 0,
+        "within_16_before": 0
+      },
+      "D03": {
+        "budget": 12,
+        "selected_yxhw": [
+          [
+            288,
+            640,
+            128,
+            128
+          ],
+          [
+            576,
+            0,
+            128,
+            128
+          ],
+          [
+            480,
+            384,
+            128,
+            128
+          ],
+          [
+            480,
+            160,
+            128,
+            128
+          ],
+          [
+            608,
+            128,
+            128,
+            128
+          ],
+          [
+            896,
+            896,
+            128,
+            128
+          ],
+          [
+            352,
+            352,
+            128,
+            128
+          ],
+          [
+            416,
+            704,
+            128,
+            128
+          ],
+          [
+            288,
+            512,
+            128,
+            128
+          ],
+          [
+            224,
+            736,
+            128,
+            128
+          ],
+          [
+            896,
+            736,
+            128,
+            128
+          ],
+          [
+            512,
+            288,
+            128,
+            128
+          ]
+        ],
+        "sensitivity": [
+          {
+            "budget": 1,
+            "unique_after": 14050,
+            "unique_before": 14050,
+            "used": 1
+          },
+          {
+            "budget": 4,
+            "unique_after": 53544,
+            "unique_before": 42984,
+            "used": 4
+          },
+          {
+            "budget": 8,
+            "unique_after": 93222,
+            "unique_before": 50558,
+            "used": 8
+          },
+          {
+            "budget": 12,
+            "unique_after": 123177,
+            "unique_before": 55136,
+            "used": 12
+          },
+          {
+            "budget": 16,
+            "unique_after": 135931,
+            "unique_before": 72170,
+            "used": 16
+          },
+          {
+            "budget": 24,
+            "unique_after": 139776,
+            "unique_before": 86576,
+            "used": 24
+          },
+          {
+            "budget": 32,
+            "unique_after": 139790,
+            "unique_before": 91779,
+            "used": 25
+          }
+        ],
+        "unique_after": 123177,
+        "unique_before": 55136
+      },
+      "D04": {
+        "budget": 6,
+        "regions": 6,
+        "regions_after": 6,
+        "regions_before": 3,
+        "windows_used": 6
+      },
+      "D05": {
+        "controls": 166,
+        "mean_distance_after": 20.921393798915833,
+        "mean_distance_before": 41.49415432660085,
+        "pairs": 12
+      },
+      "D06": {
+        "fraction_after": 0.5271554442264572,
+        "fraction_before": 0.6780862808227539,
+        "fraction_reference": 0.5271554442264574,
+        "ink_visits": 711025,
+        "max_visits": 14,
+        "supervised_visits": 1048576,
+        "unique_ink": 120377,
+        "unique_supervised": 228352
+      },
+      "D07": {
+        "disagreements": 0,
+        "elements_after": 18874368,
+        "elements_before": 100663296,
+        "output_values": 4718592
+      },
+      "D08": {
+        "block_side": 128,
+        "blocks_after": 53,
+        "blocks_before": 112,
+        "capacity": 8,
+        "examples": 64
+      },
+      "D09": {
+        "bytes_after": 7688192,
+        "bytes_before": 26214400,
+        "checked": 64,
+        "sampled_pixels": 228352
+      },
+      "D10": {
+        "edit_yx": [
+          320,
+          704
+        ],
+        "rejected_stale_edit": true,
+        "stale_after": 0,
+        "stale_before": 13,
+        "views": 14
+      }
+    },
+    "PHerc0841": {
+      "D01": {
+        "below_density_after": 0,
+        "below_density_before": 38,
+        "eligible": 640,
+        "exact_selected": 345,
+        "rectangle_selected": 383
+      },
+      "D02": {
+        "direct": 0,
+        "kept": 0,
+        "trainable": 0,
+        "within_16_after": 0,
+        "within_16_before": 0
+      },
+      "D03": {
+        "budget": 12,
+        "selected_yxhw": [
+          [
+            192,
+            480,
+            128,
+            128
+          ],
+          [
+            768,
+            576,
+            128,
+            128
+          ],
+          [
+            128,
+            192,
+            128,
+            128
+          ],
+          [
+            224,
+            800,
+            128,
+            128
+          ],
+          [
+            672,
+            352,
+            128,
+            128
+          ],
+          [
+            640,
+            128,
+            128,
+            128
+          ],
+          [
+            896,
+            576,
+            128,
+            128
+          ],
+          [
+            800,
+            320,
+            128,
+            128
+          ],
+          [
+            768,
+            96,
+            128,
+            128
+          ],
+          [
+            224,
+            320,
+            128,
+            128
+          ],
+          [
+            288,
+            544,
+            128,
+            128
+          ],
+          [
+            160,
+            832,
+            128,
+            128
+          ]
+        ],
+        "sensitivity": [
+          {
+            "budget": 1,
+            "unique_after": 14161,
+            "unique_before": 14161,
+            "used": 1
+          },
+          {
+            "budget": 4,
+            "unique_after": 54776,
+            "unique_before": 33995,
+            "used": 4
+          },
+          {
+            "budget": 8,
+            "unique_after": 99558,
+            "unique_before": 66754,
+            "used": 8
+          },
+          {
+            "budget": 12,
+            "unique_after": 132742,
+            "unique_before": 74752,
+            "used": 12
+          },
+          {
+            "budget": 16,
+            "unique_after": 155558,
+            "unique_before": 83957,
+            "used": 16
+          },
+          {
+            "budget": 24,
+            "unique_after": 175168,
+            "unique_before": 97017,
+            "used": 24
+          },
+          {
+            "budget": 32,
+            "unique_after": 179673,
+            "unique_before": 115802,
+            "used": 32
+          }
+        ],
+        "unique_after": 132742,
+        "unique_before": 74752
+      },
+      "D04": {
+        "budget": 4,
+        "regions": 4,
+        "regions_after": 4,
+        "regions_before": 2,
+        "windows_used": 4
+      },
+      "D05": {
+        "controls": 139,
+        "mean_distance_after": 28.866305175648804,
+        "mean_distance_before": 64.69706181221439,
+        "pairs": 12
+      },
+      "D06": {
+        "fraction_after": 0.5871546429446614,
+        "fraction_before": 0.714993289479112,
+        "fraction_reference": 0.5871546429446612,
+        "ink_visits": 745304,
+        "max_visits": 12,
+        "supervised_visits": 1042393,
+        "unique_ink": 150951,
+        "unique_supervised": 257089
+      },
+      "D07": {
+        "disagreements": 0,
+        "elements_after": 18874368,
+        "elements_before": 100663296,
+        "output_values": 4718592
+      },
+      "D08": {
+        "block_side": 128,
+        "blocks_after": 47,
+        "blocks_before": 114,
+        "capacity": 8,
+        "examples": 64
+      },
+      "D09": {
+        "bytes_after": 8925184,
+        "bytes_before": 26214400,
+        "checked": 64,
+        "sampled_pixels": 262144
+      },
+      "D10": {
+        "edit_yx": [
+          224,
+          512
+        ],
+        "rejected_stale_edit": true,
+        "stale_after": 0,
+        "stale_before": 11,
+        "views": 12
+      }
+    }
+  },
+  "villa_file_sha256": "439b6b0c25c1d496475399651ac3f3cbb03e96d6a76fdb4f2556f5acc4d03896"
+}

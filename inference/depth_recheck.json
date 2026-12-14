@@ -1,0 +1,50 @@
+{
+  "PHerc0841": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "42ff75fda6d83ef4700f78173863fada4f6c6edf5cc64e7c949349a7901b92d1",
+    "selected_brier": 0.11555521336944148
+  },
+  "PHerc0500P2-A": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "c31c9b0bdd9573665fa6595000b060c048b0c2b6819633ff91db5a913a096916",
+    "selected_brier": 0.09503780252782018
+  },
+  "PHerc0500P2-B": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "4e1cff6b8b428ad19a82d6e7e476084c49ed2f28b5678384c82d9fe03d5e6a47",
+    "selected_brier": 0.10610387086175013
+  },
+  "PHerc0500P2-C": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "fb447e43b9e930ceab2520fabdc02c235fe7be3a921192c4361525cf73b6d521",
+    "selected_brier": 0.16101280876048718
+  },
+  "PHerc0841-A": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "07b893304014be684fc72fac96ad74ffdac05f5c174611d5511b29ecf174394b",
+    "selected_brier": 0.11529152160553824
+  },
+  "PHerc0841-B": {
+    "start": 5,
+    "original_tiles": 27,
+    "new_forwards": 9,
+    "exact_matches": 9,
+    "concatenated_sha256": "bec0c52d20b3ff0d9204da592b130c25f5ddf40a08d7a06fcf9435ae84eab002",
+    "selected_brier": 0.09143883200576092
+  }
+}

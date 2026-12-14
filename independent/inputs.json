@@ -1,0 +1,22 @@
+{
+  "PHerc0814": {
+    "checksums": {
+      "labels/inklabels.png": "d9a8e0c5c33103b2339c3014a7e2e3fd7b69f5c648bd4f1aba0030b66aa48785",
+      "labels/supervision.png": "6b776abfa6f1fb0b556eba477fdd064fa56d02dbc631285f5e59621f587adb90",
+      "labels/validation.png": "4c3fcfde620b23f1256f76e434d5181b7e36409363089fac140705f410bb0aba",
+      "native": "f49129a92e1e29c4dfb7bf57a196dda90ad5bfee32e6f061284e2c9a06d2db89",
+      "stack.npy": "f8fe2fcaa906aa41343079da7ff8a43534c8713876406fc4ba68277690b3e352"
+    },
+    "label_root": "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/",
+    "origin_yx_l2": [
+      896,
+      256
+    ],
+    "source": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+    "source_depth": 109,
+    "source_z_half_open": [
+      4,
+      100
+    ]
+  }
+}

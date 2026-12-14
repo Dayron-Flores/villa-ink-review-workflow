@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "revision": 8,
+    "changed_states": 8,
+    "changed_ink": 8,
+    "changed_supervision": 0,
+    "validation_pixels": 181931,
+    "validation_digest": "8fa61ad35187e7896150d3d7b004c1322eb95f63e765e0a5df4f36f195653132",
+    "changed_inside_validation": 0,
+    "shape_zyx": [
+      24,
+      1024,
+      1024
+    ],
+    "crop_ct_digest": "4c7bf7d8909fc1b310819302288d71a244b2fdcd02c0fe86be6b500c624ff510"
+  },
+  "negative_controls": [
+    [
+      "unchanged",
+      "No edits"
+    ],
+    [
+      "off_grid",
+      "Change outside the review region"
+    ],
+    [
+      "invalid_level",
+      "Use a registered uint8 0/127/255 image"
+    ]
+  ],
+  "regions": 8,
+  "changed_windows": 8,
+  "source_untouched": true
+}

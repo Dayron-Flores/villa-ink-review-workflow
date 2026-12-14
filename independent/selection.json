@@ -1,0 +1,28 @@
+{
+  "available_chunks": 307,
+  "case": "PHerc0814",
+  "cell_um": 9.596,
+  "core_fully_supervised_before_signal": 348779,
+  "eligible_locations": 61,
+  "label_root": "PHerc0814/segments/20260226000000-46527_2um_try2/ink-labels/2.399um-volume-20260309142202/20260918/",
+  "method": "Max fully supervised interior pixels among complete 8x8 L2 tile squares. Margin 128. Ties by y then x.",
+  "origin_yx_l0": [
+    3584,
+    1024
+  ],
+  "origin_yx_l2": [
+    896,
+    256
+  ],
+  "shape_zyx": [
+    24,
+    1024,
+    1024
+  ],
+  "source": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+  "source_depth": 109,
+  "source_z_half_open": [
+    4,
+    100
+  ]
+}

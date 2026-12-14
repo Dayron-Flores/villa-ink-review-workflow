@@ -1,0 +1,46 @@
+{
+  "PHerc0500P2": {
+    "combined": {
+      "selected_errors": 6986,
+      "selected_supervised": 72682,
+      "total_errors": 74498,
+      "total_supervised": 791774,
+      "random_expected_errors": 9312.25,
+      "windows": 8,
+      "selected_fraction": 0.09611733303981729,
+      "all_fraction": 0.0940899802216289
+    },
+    "depth": {
+      "selected_errors": 21633,
+      "selected_supervised": 101281,
+      "total_errors": 74498,
+      "total_supervised": 791774,
+      "random_expected_errors": 9312.25,
+      "windows": 8,
+      "selected_fraction": 0.21359386261983984,
+      "all_fraction": 0.0940899802216289
+    }
+  },
+  "PHerc0841": {
+    "combined": {
+      "selected_errors": 134,
+      "selected_supervised": 76384,
+      "total_errors": 100374,
+      "total_supervised": 801675,
+      "random_expected_errors": 12546.75,
+      "windows": 8,
+      "selected_fraction": 0.0017542940930037705,
+      "all_fraction": 0.12520535129572458
+    },
+    "depth": {
+      "selected_errors": 31910,
+      "selected_supervised": 87670,
+      "total_errors": 100374,
+      "total_supervised": 801675,
+      "random_expected_errors": 12546.75,
+      "windows": 8,
+      "selected_fraction": 0.363978555948443,
+      "all_fraction": 0.12520535129572458
+    }
+  }
+}
